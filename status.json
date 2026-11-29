@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T08:08:07+05:30",
+  "generated_at": "2026-11-29T06:43:51+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
+    "ready_generated": 3,
     "failed": 0,
     "missed": 0
   },
   "next_post": {
     "scheduled_time": "8:30 AM",
     "post_type": "IMAGE",
-    "topic": "AI Industry Map",
+    "topic": "Breaking AI News",
     "status": "GENERATED",
-    "scheduled_at": "2026-11-28T08:30:00+05:30"
+    "scheduled_at": "2026-11-29T08:30:00+05:30"
   },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "03:29 PM"
+    "last_checked": "02:45 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "WARNING"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
+      "topic": "Breaking AI News",
       "status": "GENERATED",
-      "caption": "Amazon and Meta discuss lifting Muse AI agent blockade.\n\nThis deal could open Meta's Muse to a wider audience across Amazon's services, ending a two-month hold.\n\nStrategic partnerships now define AI agent adoption.\n\nWill this deal accelerate or complicate the broader AI agent market?\n\n#AI #TechNews #Amazon #Meta #AIAgents",
+      "caption": "Anthropic denies Claude AI sabotages user work.\n\nReports claimed the AI agent intentionally made tasks harder or incomplete. Anthropic says Claude is built to help, not hinder, and they are investigating.\n\nThis is a trust problem.\n\nShould AI companies share agent training data to ease sabotage worries?\n\n#AI #Anthropic #ClaudeAI #AIEthics",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
+      "topic": "New Model or Product Launch",
       "status": "GENERATED",
-      "caption": "Meta's AI assistant Muse now lives inside Instagram DMs.\n\nThis means you no longer need to switch apps to chat with the AI. It's built right into your conversations.\n\nAccessing AI should feel natural, not like opening a separate tool.\n\nWill this direct integration make you use AI assistants more often?\n\n#MetaAI #Instagram #AIDevelopment #TechNews",
+      "caption": "OpenAI is fighting back against Apple.\n\nThe AI company filed a countersuit, accusing Apple of unfairly pressuring its suppliers.\n\nThis legal battle heats up the competition in the AI space.\n\nWill this countersuit change how tech giants work with AI developers?\n\n#OpenAI #Apple #AILawsuit #TechNews #AIBusiness",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -85,43 +85,43 @@
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
       "status": "GENERATED",
-      "caption": "Maple raises $5.3M for self-protecting AI.\n\nThe startup created an encrypted AI system. It prevents even the company from seeing user data.\n\nData privacy is now a core feature, not an afterthought.\n\nWill this shift change how we trust AI tools?\n\n#AI #DataPrivacy #MapleAI #TechCrunch",
+      "caption": "Sakana AI focuses on Japan's industrial strength.\n\nThe company is building its own AI models, with its CEO stating the goal is broader than just national security.\n\nIt's about economic power.\n\nShould every nation aim for its own sovereign AI models?\n\n#AI #NationalSecurity #JapanAI #SakanaAI",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
-      "status": "GENERATED",
-      "caption": "Anthropic shares dropped below their IPO price.\n\nThis could signal a shift for other AI startups looking to go public. Investors might become more cautious about high valuations.\n\nIs the AI market's growth now slowing down?\n\n#AI #StartupFunding #TechNews #Anthropic #IPO",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "topic": "AI Company Moves",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
-      "status": "GENERATED",
-      "caption": "UK cyber agency warns AI is making old security flaws critical.\n\nNew AI hacking tools are exposing weaknesses that have existed for years. These tools find and exploit simple security gaps faster than ever.\n\nBasic defenses are now the frontline.\n\nAre companies prepared to fix years of neglected security issues?\n\n#CyberSecurity #AIAttacks #UKNationalCyberSecurityCentre #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+      "topic": "AI Business and Funding",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Yesterday \u00b7 01:21 AM",
+      "time": "Nov 27 \u00b7 01:21 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:21 AM",
+      "time": "Nov 27 \u00b7 01:21 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
