@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T17:48:00+05:30",
+  "generated_at": "2026-12-01T14:53:06+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 3,
     "failed": 0,
-    "missed": 3
+    "missed": 2
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "1:30 PM",
+    "post_type": "IMAGE",
+    "topic": "Engagement Insight",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-01T13:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "WARNING"
+      "status": "HEALTHY"
     },
     "slack": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Research Breakthrough",
+      "topic": "AI Industry Map",
       "status": "MISSED",
-      "caption": "Smart contact lenses and bandages are bringing AI closer to us.\n\nTwo startups are pushing technology directly onto the human eye and skin. This moves beyond watches and phones, making devices part of our physical experience.\n\nImagine tech that sees what you see, or feels what you feel.\n\nWill this shift lead to better health, or new privacy worries?\n\n#WearableAI #BioTech #FutureTech",
+      "caption": "Soket AI plans a massive AI model by 2027.\n\nIndia is leading a new $27 million funding round for the company. Soket aims to build a one trillion-parameter AI model, with talks already underway for over $200 million more.\n\nSome investors were hesitant about the company's big plans.\n\nDoes a trillion-parameter model need a completely new kind of computing architecture?\n\n#SoketAI #AIModel #IndiaAI #TechFunding",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "AI Policy and Safety News",
+      "topic": "What the New Release Changes",
       "status": "MISSED",
-      "caption": "Secretly recording dates with AI is now a real legal issue.\n\nA hedge fund manager used AI to analyze his romantic encounters, leading to legal trouble. This shows how quickly personal AI use can cross ethical and legal lines.\n\nTechnology often moves faster than our rules.\n\nShould there be clearer laws defining ethical AI use in private life?\n\n#AIPolicy #AISafety #EthicsInAI #TechLaw",
+      "caption": "Aries Global just secured $500 million in funding.\n\nThis AI rollup startup buys existing software companies and then rebuilds them using AI. The new capital, from General Catalyst, will help Aries pursue much bigger acquisitions.\n\nIt\u2019s not just buying companies; it\u2019s buying a future.\n\nWill this model of AI integration become the standard for legacy software?\n\n#AriesGlobal #AIFunding #GeneralCatalyst #TechNews #AIStrategy",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,89 +84,89 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Indian AI coding startup Rocket is closing its doors.\n\nAfter securing investments from Accel and Salesforce Ventures, Rocket announced it had only months of funding left. A planned funding round was canceled, leading to the shutdown.\n\nEven with strong backing, runway can evaporate fast.\n\nWhat could have been done differently to secure Rocket's future?\n\n#AI #StartupNews #TechCrunchAI #Funding",
+      "status": "GENERATED",
+      "caption": "OpenAI and Anthropic agree on pacing AI development.\n\nAnthropic's CEO proposed specific laws to slow down advanced AI. OpenAI's leaders also called for limits but did not suggest government involvement or enforcement.\n\nOne wants clear rules. The other, a general agreement.\n\nShould AI pacing be mandated by law or guided by industry consensus?\n\n#AIPolicy #AIEthics #OpenAI #Anthropic",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "Model or Tool Comparison News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "topic": "AI Trend in the News",
+      "status": "GENERATED",
+      "caption": "OpenAI's new model solved an old historical puzzle.\n\nThe AI figured out the forgotten French nobleman who created an anonymous 1808 sketchbook. This shows how AI can uncover hidden connections in vast amounts of information.\n\nIt's a powerful tool for history.\n\nCould AI rewrite parts of history we thought were settled?\n\n#OpenAI #AI #TechNews #History #ArtificialIntelligence",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI at Work",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "topic": "AI Numbers Today",
+      "status": "GENERATED",
+      "caption": "Google's AI just found a new chemical reaction.\n\nWorking with Molecule.one, their AI system discovered a commercially useful reaction. This shows how automated labs could change fields like drug discovery and new materials.\n\nFuture science might not look like human science.\n\nCould AI discover things we'd never even imagine?\n\n#GoogleAI #Chemistry #AIResearch",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -219,12 +225,6 @@
     },
     {
       "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "category": "MISSED",
       "recommendation": "Review scheduling and the grace period."
