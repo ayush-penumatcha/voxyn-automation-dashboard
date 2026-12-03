@@ -1,31 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T21:35:19+05:30",
+  "generated_at": "2026-12-03T23:01:29+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "total": 5,
     "posted": 0,
     "ready_generated": 0,
     "failed": 0,
-    "missed": 5
+    "missed": 0
   },
   "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "11:25 PM"
+    "last_checked": "04:41 AM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -55,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "MISSED",
-      "caption": "OpenAI adds Dots agent to ChatGPT\n\nOpenAI rolls out the Dots agent to ChatGPT Plus users alongside a mobile app redesign.\n\nA new tab for dots changes how users interact with the mobile interface.\n\nWill a dedicated tab make everyday agents feel natural or just clutter the screen?\n\n#AI #OpenAI #ChatGPT #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "topic": "AI Research Breakthrough",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "MISSED",
-      "caption": "AWS brings Claude on premises\n\nAnthropic's technology now runs directly inside private customer data centers through AWS infrastructure.\n\nData stays local while advanced reasoning goes to work.\n\nWho keeps control when AI enters the firewall?\n\n#AWS #Anthropic #CloudComputing #EnterpriseTech #DataSecurity",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "topic": "AI Policy and Safety News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,89 +78,84 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Reliance Jio and Accenture formed a $480M AI venture.\n\nThey plan to test products across massive domestic businesses before selling them globally.\n\nLocal scale meets global reach.\n\nCan testing in emerging markets beat standard Silicon Valley sales playbooks?\n\n#RelianceJio #Accenture #EnterpriseAI #ArtificialIntelligence #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "MISSED",
-      "caption": "Motional hits the Vegas strip.\n\nHyundai and Uber launch a driverless robotaxi service in Las Vegas, taking safety drivers out of the front seat entirely.\n\nFewer steering wheels. More open pavement.\n\nWill riders trust an empty front seat faster than cities can update their traffic laws?\n\n#AI #AutonomousVehicles #Hyundai #Uber #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "topic": "Model or Tool Comparison News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "MISSED",
-      "caption": "Ora secures $75 million\n\nSequoia, Index, and Bessemer just backed Ora with $75 million to adapt websites for automated software agents.\n\nThe startup reached a $435 million valuation just six months after launching.\n\nCan websites be redesigned for machines without breaking the human experience?\n\n#AI #TechNews #Sequoia #VentureCapital #AIAGENTS",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "topic": "AI at Work",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 01:10 AM",
+      "time": "Today \u00b7 11:01 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:10 AM",
+      "time": "Today \u00b7 11:01 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:10 AM",
+      "time": "Today \u00b7 11:01 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:10 AM",
+      "time": "Today \u00b7 11:01 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:10 AM",
+      "time": "Today \u00b7 11:01 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 30 \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 01:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 30 \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 01:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 30 \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 01:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 30 \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 01:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 30 \u00b7 05:47 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Nov 30 \u00b7 05:47 PM",
+      "time": "Yesterday \u00b7 01:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -190,56 +185,30 @@
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 27 \u00b7 01:21 AM",
+      "time": "Nov 30 \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 27 \u00b7 01:21 AM",
+      "time": "Nov 30 \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 26 \u00b7 04:18 PM",
+      "time": "Nov 30 \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Nov 26 \u00b7 04:18 PM",
+      "time": "Nov 30 \u00b7 05:47 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Nov 30 \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
