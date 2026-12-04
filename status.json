@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T02:02:19+05:30",
+  "generated_at": "2026-12-04T23:30:22+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,21 +10,15 @@
     "date": "2026-12-04",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
-    "failed": 0,
-    "missed": 0
+    "ready_generated": 0,
+    "failed": 1,
+    "missed": 4
   },
-  "next_post": {
-    "scheduled_time": "8:30 AM",
-    "post_type": "IMAGE",
-    "topic": "AI Industry Map",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-04T08:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "04:41 AM"
+    "last_checked": "07:54 AM"
   },
   "systems": {
     "generator": {
@@ -43,7 +37,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ACTIVE"
+      "status": "ERROR"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -62,7 +56,7 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "AI Industry Map",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "GPU rental prices are holding steady.\n\nWhile hardware markets react to Nvidia news, rental rates show calm.\n\nCompute costs remain the ultimate pulse check.\n\nAre steady rental prices a sign of balanced supply, or just a delayed reaction to market shifts?\n\n#AI #Nvidia #CloudComputing #TechNews #Compute",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
@@ -73,7 +67,7 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "What the New Release Changes",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Dew builds a browser around agents.\n\nA new Mac browser named Dew takes direct aim at Arc by weaving AI agents into standard web navigation instead of treating them like a chat sidebar.\n\nThe browser reads open pages to handle multi-step tasks natively.\n\nWill native agent browsers replace extensions?\n\n#AI #WebBrowsers #TechNews #Productivity #Mac",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
@@ -84,7 +78,7 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
+      "status": "AUTH_REQUIRED",
       "caption": "Nvidia loses track of sold chips.\n\nHuang admitted the company cannot reliably trace hardware after third parties resell it.\n\nHardware control stops at the first sale.\n\nCan any chip maker police global distribution?\n\n#Nvidia #SupplyChain #TechNews #Microchips",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
@@ -95,7 +89,7 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Trend in the News",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Jensen Huang speaks out on exit\n\nNvidia chief executive Jensen Huang stated that he resigned voluntarily after breaking company rules through an affair with a senior employee.\n\nThe timeline shifts from rumor to official testimony.\n\nDid the board handle this transition correctly?\n\n#Nvidia #JensenHuang #TechNews #ArtificialIntelligence",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
@@ -106,7 +100,7 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Numbers Today",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Nvidia banned Megaspeed over smuggling risks.\n\nThe chip giant cut off the Malaysian operator in June 2025 after inspections were blocked.\n\nOne banned partner can stall global shipments.\n\nHow should suppliers verify where chips end up?\n\n#AI #Nvidia #TechNews #SupplyChain",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
@@ -116,6 +110,31 @@
   ],
   "recent_activity": [
     {
+      "time": "Today \u00b7 11:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 11:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 11:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 11:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 02:45 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
       "time": "Yesterday \u00b7 11:01 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
@@ -162,31 +181,6 @@
     },
     {
       "time": "Dec 02 \u00b7 01:10 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Nov 30 \u00b7 05:47 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Nov 30 \u00b7 05:47 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Nov 30 \u00b7 05:47 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Nov 30 \u00b7 05:47 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Nov 30 \u00b7 05:47 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -216,5 +210,36 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "AUTH_REQUIRED",
+      "recommendation": "Renew LinkedIn authentication."
+    },
+    {
+      "scheduled_time": "4:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "5:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    }
+  ]
 }
