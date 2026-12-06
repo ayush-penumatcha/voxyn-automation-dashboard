@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T22:53:43+05:30",
+  "generated_at": "2026-12-06T07:08:43+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
-    "failed": 1,
-    "missed": 4
+    "ready_generated": 5,
+    "failed": 0,
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Research Breakthrough",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-06T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -37,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ERROR"
+      "status": "ACTIVE"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "MISSED",
-      "caption": "Nvidia questions tone at top\n\nNvidia blamed executive oversight problems in a late SEC filing as investigations into Jensen Huang continue.\n\nThe tone at the top just became a public filing issue.\n\nCan internal governance keep pace with explosive growth?\n\n#Nvidia #SEC #TechNews #CorporateGovernance",
+      "topic": "AI Research Breakthrough",
+      "status": "GENERATED",
+      "caption": "New cryptography flaws\n\nOpenAI and Anthropic released a joint statement easing fears over newly discovered cryptography vulnerabilities.\n\nFederal agencies raised alarms before the labs clarified the actual risk level.\n\nAre joint statements from competing labs enough to calm public security concerns?\n\n#AI #OpenAI #Anthropic #Cybersecurity #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "MISSED",
-      "caption": "OpenAI revenue hits fifty billion\n\nThe maker of ChatGPT reaches a massive financial milestone even with recent quarter stagnation and model billing issues.\n\nFifty billion dollars running through the system changes what labs can build next.\n\nCan billing bugs stall the industry forever or just slow the climb?\n\n#AI #OpenAI #TechNews",
+      "topic": "AI Policy and Safety News",
+      "status": "GENERATED",
+      "caption": "YouTube cuts off fully AI tracks\n\nYouTube stops subscription payouts for songs made entirely by software without human artist input.\n\nHuman creation keeps its financial backing.\n\nShould purely automated tracks earn royalties alongside human artists?\n\n#YouTube #MusicIndustry #AI #Copyright",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,84 +84,84 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "AUTH_REQUIRED",
-      "caption": "TSMC drops another $100B into Arizona.\n\nEveryone wants more silicon.\n\nLocal plants scale up.\n\nWho captures the real margin as factory capacity doubles?\n\n#AI #TSMC #Semiconductors #TechNews",
+      "status": "GENERATED",
+      "caption": "When memory fails lawmakers completely.\n\nNvidia CEO Jensen Huang repeated I do not recall 138 times during congressional testimony.\n\nTwo hundred sixty evasive answers recorded in one room.\n\nHow does leadership accountability survive when leaders simply forget the details under oath?\n\n#ArtificialIntelligence #Nvidia #JensenHuang #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "MISSED",
-      "caption": "OpenAI restricts independent lab evaluators\n\nIndependent testers face new limits inside the lab, according to safety researchers.\n\nAccess is shrinking fast.\n\nCan outside watchdogs keep big tech honest behind closed doors?\n\n#OpenAI #ApolloResearch #AISafety #TechNews",
+      "topic": "Model or Tool Comparison News",
+      "status": "GENERATED",
+      "caption": "Compute costs limit AI agents\n\nIndependent AI agents face a mundane limit when running autonomously: paying for server power.\n\nBills replace runaway sci-fi scenarios.\n\nCan market economics stop unmonitored systems before policy does?\n\n#AI #TechNews #OpenAI",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "MISSED",
-      "caption": "Jensen Huang testimony expands Nvidia crisis\n\nA Capitol Hill appearance meant to clear up chip smuggling allegations ended up creating deeper questions about oversight.\n\nMore answers brought more exposure.\n\nHow much liability rests on chipmakers when customers resell hardware?\n\n#AI #Nvidia #TechNews #ChipSmuggling",
+      "topic": "AI at Work",
+      "status": "GENERATED",
+      "caption": "Senate hearing tests Nvidia credibility\n\nLawmakers challenged Nvidia leadership over chip smuggling risks, executive conduct, and export controls in a tense Senate session.\n\nOld rules meet new export realities.\n\nCan hardware giants maintain trust when supply chains span contested borders?\n\n#Nvidia #TechPolicy #Semiconductors #ArtificialIntelligence",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 10:53 PM",
+      "time": "Yesterday \u00b7 10:53 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:53 PM",
+      "time": "Yesterday \u00b7 10:53 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:53 PM",
+      "time": "Yesterday \u00b7 10:53 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:53 PM",
+      "time": "Yesterday \u00b7 10:53 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:58 PM",
+      "time": "Yesterday \u00b7 01:58 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 11:30 PM",
+      "time": "Dec 04 \u00b7 11:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 11:30 PM",
+      "time": "Dec 04 \u00b7 11:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 11:30 PM",
+      "time": "Dec 04 \u00b7 11:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 11:30 PM",
+      "time": "Dec 04 \u00b7 11:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 02:45 PM",
+      "time": "Dec 04 \u00b7 02:45 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -210,36 +216,5 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
