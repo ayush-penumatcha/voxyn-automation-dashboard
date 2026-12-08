@@ -1,37 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T07:21:54+05:30",
+  "generated_at": "2026-12-08T07:00:19+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
+    "ready_generated": 0,
     "failed": 0,
     "missed": 0
   },
-  "next_post": {
-    "scheduled_time": "8:30 AM",
-    "post_type": "IMAGE",
-    "topic": "AI Industry Map",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-07T08:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "02:48 PM"
+    "last_checked": "03:51 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
-      "status": "GENERATED",
-      "caption": "Jensen Huang's Senate hearing hit late night.\n\nSaturday Night Live poked fun at the tense Capitol Hill interrogation, turning recent chip smuggling and export control questions into sketch comedy.\n\nThe grill became the joke.\n\nHow does pop culture parody shift public trust in chip makers?\n\n#JensenHuang #Nvidia #TechNews #SNL",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "topic": "Breaking AI News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
-      "status": "GENERATED",
-      "caption": "Anything shuts down app builder\n\nAnother high-profile builder closes doors just a year after reaching a hundred million valuation, sending users toward rival tools.\n\nFrom massive funding rounds to sudden migration notices.\n\nCan early-stage momentum survive market consolidation?\n\n#VibeCoding #Startups #TechNews #Anything #Replit",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "topic": "New Model or Product Launch",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -84,59 +78,84 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
-      "caption": "Todd Blanche defends Nvidia\n\nUS Attorney General Todd Blanche stated on Sunday news programs that he does not believe Nvidia committed any crimes.\n\nLegal defense meets market power.\n\nWill federal scrutiny shift entirely toward export controls instead of criminal charges?\n\n#ArtificialIntelligence #Nvidia #USPolitics #TechNews #TechPolicy",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
-      "status": "GENERATED",
-      "caption": "Pangram CEO warns against infallibility\n\nPangram CEO Max Spero publicly states that treating AI detection tools as infallible is a mistake.\n\nEven toolmakers admit perfection is out of reach.\n\nCan any software reliably spot AI text as models improve?\n\n#AI #Pangram #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "topic": "AI Company Moves",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
-      "status": "GENERATED",
-      "caption": "Elizabeth Warren targets Nvidia chief Jensen Huang.\n\nThe senator wants a criminal referral after suspecting false statements during chip export hearings.\n\nTestimony now faces criminal threat.\n\nWill federal prosecutors actually file charges against a major tech leader?\n\n#Nvidia #TechPolicy #Semiconductors #Congress",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "topic": "AI Business and Funding",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 02:44 AM",
+      "time": "Today \u00b7 07:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 02:44 AM",
+      "time": "Today \u00b7 07:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 02:44 AM",
+      "time": "Today \u00b7 07:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 06:39 PM",
+      "time": "Today \u00b7 07:00 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 05:29 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 09:31 AM",
+      "time": "Yesterday \u00b7 02:44 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 02:44 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 02:44 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 06 \u00b7 06:39 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Dec 06 \u00b7 09:31 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -189,31 +208,6 @@
       "time": "Dec 04 \u00b7 02:45 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 03 \u00b7 11:01 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 03 \u00b7 11:01 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 03 \u00b7 11:01 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 03 \u00b7 11:01 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 03 \u00b7 11:01 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
     }
   ],
   "issues": []
