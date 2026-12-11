@@ -1,37 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T15:39:02+05:30",
+  "generated_at": "2026-12-12T01:52:07+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "total": 5,
     "posted": 0,
-    "ready_generated": 2,
+    "ready_generated": 0,
     "failed": 0,
-    "missed": 3
+    "missed": 0
   },
-  "next_post": {
-    "scheduled_time": "4:30 PM",
-    "post_type": "IMAGE",
-    "topic": "AI Company Moves",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-11T16:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "09:17 PM"
+    "last_checked": "10:27 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "MISSED",
-      "caption": "Instinct leaves chat apps\n\nAI agent startup Instinct is launching a standalone mobile app after major messaging platforms began blocking third-party bots.\n\nPlatform risk hits the agent economy.\n\nCan standalone apps compete with native messaging integration?\n\n#AI #ArtificialIntelligence #TechNews #AIAgents",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "topic": "AI Research Breakthrough",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "MISSED",
-      "caption": "Nvidia stock loses post-hearing rally\n\nNvidia shares erased the gains following Jensen Huang's congressional appearance as market concerns return.\n\nOptimism fades quickly when the trading floor re-evaluates the headlines.\n\nWill hardware demand hold steady as regulatory scrutiny intensifies into next year?\n\n#Nvidia #StockMarket #TechNews #Chipmaker",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "topic": "AI Policy and Safety News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -84,74 +78,99 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Jensen's Chip Strategy\n\nNvidia outlined new measures in Congress to stop hardware diversion to unauthorized regions.\n\nBetter tracking beats blanket bans.\n\nCan hardware tracing ever keep pace with secondary markets?\n\n#AI #Nvidia #TechNews #Semiconductors",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "GENERATED",
-      "caption": "Google veteran Jeff Klingner resigns publicly.\n\nAfter 14 years, a senior engineer left over weapons shifts and speed concerns.\n\nWhen tenured builders walk away from the table, leadership hears the door close.\n\nWill internal dissent slow down corporate rush or simply push talent out the door?\n\n#AI #Google #TechNews #FutureOfWork",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "topic": "Model or Tool Comparison News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "GENERATED",
-      "caption": "Muse adds major enterprise integrations\n\nThe automation platform now connects Adobe, HubSpot, Airtable, Xero, and Zendesk into its workflow engine.\n\nMore business software.\nFewer manual data entry steps.\n\nWill native software integrations replace custom automation scripts built by internal engineering teams?\n\n#AI #BusinessAutomation #SoftwareNews #Adobe #HubSpot",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "topic": "AI at Work",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 09:26 AM",
+      "time": "Today \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:26 AM",
+      "time": "Today \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:21 PM",
+      "time": "Today \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:21 PM",
+      "time": "Today \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:21 PM",
+      "time": "Today \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:17 AM",
+      "time": "Yesterday \u00b7 09:26 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:17 AM",
+      "time": "Yesterday \u00b7 09:26 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:17 AM",
+      "time": "Dec 10 \u00b7 04:21 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 10 \u00b7 04:21 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 10 \u00b7 04:21 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 10 \u00b7 04:17 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 10 \u00b7 04:17 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 10 \u00b7 04:17 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -187,53 +206,9 @@
     },
     {
       "time": "Dec 08 \u00b7 05:43 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 08 \u00b7 07:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 08 \u00b7 07:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 08 \u00b7 07:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 08 \u00b7 07:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 07 \u00b7 05:29 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
