@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T09:26:40+05:30",
+  "generated_at": "2026-12-11T15:39:02+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,11 +10,17 @@
     "date": "2026-12-11",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 2,
     "failed": 0,
-    "missed": 0
+    "missed": 3
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "4:30 PM",
+    "post_type": "IMAGE",
+    "topic": "AI Company Moves",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-11T16:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "slack": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -56,10 +62,10 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "Breaking AI News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Instinct leaves chat apps\n\nAI agent startup Instinct is launching a standalone mobile app after major messaging platforms began blocking third-party bots.\n\nPlatform risk hits the agent economy.\n\nCan standalone apps compete with native messaging integration?\n\n#AI #ArtificialIntelligence #TechNews #AIAgents",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -67,10 +73,10 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "New Model or Product Launch",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Nvidia stock loses post-hearing rally\n\nNvidia shares erased the gains following Jensen Huang's congressional appearance as market concerns return.\n\nOptimism fades quickly when the trading floor re-evaluates the headlines.\n\nWill hardware demand hold steady as regulatory scrutiny intensifies into next year?\n\n#Nvidia #StockMarket #TechNews #Chipmaker",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,10 +84,10 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Jensen's Chip Strategy\n\nNvidia outlined new measures in Congress to stop hardware diversion to unauthorized regions.\n\nBetter tracking beats blanket bans.\n\nCan hardware tracing ever keep pace with secondary markets?\n\n#AI #Nvidia #TechNews #Semiconductors",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -89,10 +95,10 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Company Moves",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Google veteran Jeff Klingner resigns publicly.\n\nAfter 14 years, a senior engineer left over weapons shifts and speed concerns.\n\nWhen tenured builders walk away from the table, leadership hears the door close.\n\nWill internal dissent slow down corporate rush or simply push talent out the door?\n\n#AI #Google #TechNews #FutureOfWork",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -100,10 +106,10 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Business and Funding",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Muse adds major enterprise integrations\n\nThe automation platform now connects Adobe, HubSpot, Airtable, Xero, and Zendesk into its workflow engine.\n\nMore business software.\nFewer manual data entry steps.\n\nWill native software integrations replace custom automation scripts built by internal engineering teams?\n\n#AI #BusinessAutomation #SoftwareNews #Adobe #HubSpot",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
       "theme_name": "",
       "theme_family": ""
     }
@@ -210,5 +216,24 @@
       "message": "LinkedIn authentication required"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    }
+  ]
 }
