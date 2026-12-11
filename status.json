@@ -1,37 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T16:22:00+05:30",
+  "generated_at": "2026-12-11T09:26:40+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "total": 5,
     "posted": 0,
-    "ready_generated": 2,
+    "ready_generated": 0,
     "failed": 0,
-    "missed": 3
+    "missed": 0
   },
-  "next_post": {
-    "scheduled_time": "4:30 PM",
-    "post_type": "IMAGE",
-    "topic": "AI Trend in the News",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-10T16:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "06:52 PM"
+    "last_checked": "09:17 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
-      "status": "MISSED",
-      "caption": "Nothing shifts focus\n\nCarl Pei states Nothing must evolve beyond a mere hardware challenger to build native AI wearables.\n\nBuilding gadgets is easy.\nRewriting internal processes is hard.\n\nCan hardware brands successfully transition into AI software companies without losing their core design identity?\n\n#AI #TechNews #Nothing #Wearables #ConsumerTech",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "topic": "Breaking AI News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
-      "status": "MISSED",
-      "caption": "Nvidia warns on export rules\n\nThe chipmaker released a new regulatory filing detailing rising compliance hurdles, export rule friction, and smaller cloud customer risks.\n\nThe fine print shows the business is hitting harder limits than the headline revenue numbers suggest.\n\nWill stricter trade rules slow down hardware rollouts faster than software demand can grow?\n\n#Nvidia #TechNews #ArtificialIntelligence #Semiconductors",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "topic": "New Model or Product Launch",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -84,89 +78,99 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Foil launches trust layer for bots.\n\nFormer X product leaders built a startup to separate helpful automated software from malicious scrapers.\n\nGood bots need to work. Bad bots need to stop.\n\nHow do we verify machine identity without breaking open web access?\n\n#AI #StartupNews #Cybersecurity #ArtificialIntelligence",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
-      "status": "GENERATED",
-      "caption": "Valkai hits unicorn status fast\n\nValkai reached a $1.5 billion valuation in just two years with backing from Sequoia, Index, and Andreessen Horowitz.\n\nA two-year-old startup hits mega scale.\n\nCan computational biology sustain these valuations before clinical trials deliver real drugs?\n\n#Valkai #Biotech #VentureCapital #AI",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "topic": "AI Company Moves",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
-      "status": "GENERATED",
-      "caption": "AgentPhone gives digital tools a direct line.\n\nThe startup raised 4.5 million dollars to let AI agents sign up for phone numbers and text across apps.\n\nSoftware now makes phone calls without human hands.\n\nWould you trust an AI agent to handle your customer service calls entirely alone?\n\n#AI #TechNews #AIAgents #StartupNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "topic": "AI Business and Funding",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 04:21 PM",
+      "time": "Today \u00b7 09:26 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 04:21 PM",
+      "time": "Today \u00b7 09:26 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 04:21 PM",
+      "time": "Yesterday \u00b7 04:21 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 04:17 AM",
+      "time": "Yesterday \u00b7 04:21 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 04:17 AM",
+      "time": "Yesterday \u00b7 04:21 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 04:17 AM",
+      "time": "Yesterday \u00b7 04:17 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:22 PM",
+      "time": "Yesterday \u00b7 04:17 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:22 PM",
+      "time": "Yesterday \u00b7 04:17 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 05:03 AM",
+      "time": "Dec 09 \u00b7 01:22 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 05:03 AM",
+      "time": "Dec 09 \u00b7 01:22 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 05:03 AM",
+      "time": "Dec 09 \u00b7 05:03 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 09 \u00b7 05:03 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 09 \u00b7 05:03 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -204,36 +208,7 @@
       "time": "Dec 07 \u00b7 05:29 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 07 \u00b7 02:44 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 07 \u00b7 02:44 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
