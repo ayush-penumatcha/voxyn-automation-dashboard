@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T01:52:07+05:30",
+  "generated_at": "2026-12-12T16:00:46+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,11 +10,17 @@
     "date": "2026-12-12",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 2,
     "failed": 0,
-    "missed": 0
+    "missed": 3
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "4:30 PM",
+    "post_type": "IMAGE",
+    "topic": "Model or Tool Comparison News",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-12T16:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "slack": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -56,10 +62,10 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "AI Research Breakthrough",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Hyprlabs builds shape-shifting robots\n\nTim Kentley-Klay built a new delivery machine that transforms its chassis to navigate city streets.\n\nThe startup aims to make deliveries free.\n\nCan zero-fee delivery robots change city logistics?\n\n#Robotics #Automation #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -67,10 +73,10 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "AI Policy and Safety News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "SpaceX builds 64-foot wall\n\nSpaceX erects a massive physical barrier around its Colossus data centers to block persistent noise complaints from neighbors.\n\nLocal residents remain skeptical about whether height alone will quiet the industrial hum.\n\nCan physical architecture solve community friction around massive AI hubs?\n\n#SpaceX #DataCenters #Colossus #TechPolicy #AIInfrastructure",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,10 +84,10 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Cooling AI data centers\n\nKarman raised $320M to cool massive server loads with SpaceX-inspired thermal hardware.\n\nOne giant heat pump replaces five conventional chillers.\n\nCan mechanical engineering keep pace with soaring chip power density?\n\n#AIInfrastructure #DataCenters #Karman #TechNews #Hardware",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -89,10 +95,10 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "Model or Tool Comparison News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "AI policy clashes with tech culture.\n\nWashington is exploring state-led AI oversight, but traditional security clearance rules around foreign ties and past drug use clash with Silicon Valley hiring norms.\n\nState control meets startup reality.\n\nWill federal vetting block top frontier researchers from building national security models?\n\n#AI #AIPolicy #TechNews #NationalSecurity",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -100,10 +106,10 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI at Work",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Jensen Huang faced fresh export scrutiny in Congress.\n\nLawmakers questioned chip executives about missing paperwork and unauthorized third-party shipments.\n\nNational security rules now clash with global supply chains.\n\nHow should governments enforce chip rules without stalling technology markets?\n\n#JensenHuang #Nvidia #AIPolicy #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "theme_name": "",
       "theme_family": ""
     }
@@ -210,5 +216,24 @@
       "message": "LinkedIn authentication required"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    }
+  ]
 }
