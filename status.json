@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T07:45:28+05:30",
+  "generated_at": "2026-12-13T14:00:48+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,11 +10,17 @@
     "date": "2026-12-13",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 3,
     "failed": 0,
-    "missed": 0
+    "missed": 2
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "1:30 PM",
+    "post_type": "IMAGE",
+    "topic": "Engagement Insight",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-13T13:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "slack": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -56,10 +62,10 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "AI Industry Map",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Google pauses work with Mercor\n\nGoogle reportedly steps back from data labeling startup Mercor amid shifting vendor relationships.\n\nContracts stop quietly while supply chains adjust.\n\nWhich matters more for AI startups: rapid enterprise scaling or rigorous compliance oversight?\n\n#Google #Mercor #TechNews #AILabs #BusinessStrategy",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -67,10 +73,10 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "What the New Release Changes",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "MISSED",
+      "caption": "Safety insiders lobby labs\n\nFormer safety staff from OpenAI and Anthropic are urging lawmakers to pass laws slowing frontier development.\n\nInternal pressures push safety aside.\n\nCan regulation fix internal lab culture?\n\n#AI #OpenAI #Anthropic #AIPolicy",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,10 +84,10 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "OpenAI revenue growth slows\n\nOpenAI reportedly missed internal revenue targets during November.\n\nCan rapid scaling continue when enterprise growth hits a wall?\n\nIs a revenue slowdown normal market correction or a sign of deeper demand limits?\n\n#AI #OpenAI #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -89,10 +95,10 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Trend in the News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Gemini automates saved browser skills\n\nGoogle builds automated skills directly into Chrome to execute repeated instructions.\n\nSaved browser habits now run without manual prompting.\n\nWill automated browser routines replace traditional macro tools?\n\n#Google #Gemini #Chrome #AIPolicy #FutureOfWork",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -100,10 +106,10 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Numbers Today",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Instinct lands in Google Messages\n\nAI agent Instinct now runs inside Google Messages via RCS, skipping app stores entirely.\n\nTexting an agent feels like texting a human.\n\nWill chat apps become the default operating system for software agents?\n\n#AI #ArtificialIntelligence #Google #AIAgents #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "theme_name": "",
       "theme_family": ""
     }
@@ -210,5 +216,18 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    }
+  ]
 }
