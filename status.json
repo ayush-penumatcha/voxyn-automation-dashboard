@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T21:30:53+05:30",
+  "generated_at": "2026-12-14T14:28:47+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 3,
     "failed": 0,
-    "missed": 5
+    "missed": 2
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "1:30 PM",
+    "post_type": "IMAGE",
+    "topic": "Engagement Insight",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-14T13:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
+      "topic": "Breaking AI News",
       "status": "MISSED",
-      "caption": "Google pauses work with Mercor\n\nGoogle reportedly steps back from data labeling startup Mercor amid shifting vendor relationships.\n\nContracts stop quietly while supply chains adjust.\n\nWhich matters more for AI startups: rapid enterprise scaling or rigorous compliance oversight?\n\n#Google #Mercor #TechNews #AILabs #BusinessStrategy",
+      "caption": "Apple plans a major hardware barrage for 2027.\n\nThe company is preparing a new line of smart glasses alongside multiple iPhone releases to mark two decades of its flagship phone.\n\nTwenty years of phones leads to a massive hardware refresh.\n\nWill a pair of smart glasses finally convince everyday shoppers to wear computer screens on their faces?\n\n#Apple #SmartGlasses #TechNews #FutureOfTech",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
+      "topic": "New Model or Product Launch",
       "status": "MISSED",
-      "caption": "Safety insiders lobby labs\n\nFormer safety staff from OpenAI and Anthropic are urging lawmakers to pass laws slowing frontier development.\n\nInternal pressures push safety aside.\n\nCan regulation fix internal lab culture?\n\n#AI #OpenAI #Anthropic #AIPolicy",
+      "caption": "Half a million users picked safety.\n\nAnthropic surveyed 490,074 Claude users about what matters most. Safety came out as the top request.\n\nGuardrails beat raw speed every time.\n\nWould you trade safety filters for faster answers?\n\n#AI #Anthropic #Claude #AIPolicy #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,109 +84,109 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "OpenAI revenue growth slows\n\nOpenAI reportedly missed internal revenue targets during November.\n\nCan rapid scaling continue when enterprise growth hits a wall?\n\nIs a revenue slowdown normal market correction or a sign of deeper demand limits?\n\n#AI #OpenAI #TechNews",
+      "status": "GENERATED",
+      "caption": "Fake Vikings online\n\nAI video generators are flooding feeds with Viking aesthetics tied to fringe political movements.\n\nPixels hide a real agenda.\n\nShould platforms label synthetic political tropes?\n\n#AI #TechNews #ArtificialIntelligence #SyntheticMedia #ContentModeration",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
-      "status": "MISSED",
-      "caption": "Gemini automates saved browser skills\n\nGoogle builds automated skills directly into Chrome to execute repeated instructions.\n\nSaved browser habits now run without manual prompting.\n\nWill automated browser routines replace traditional macro tools?\n\n#Google #Gemini #Chrome #AIPolicy #FutureOfWork",
+      "topic": "AI Company Moves",
+      "status": "GENERATED",
+      "caption": "Tetris blocks counter AI cyberattacks\n\nResearchers found that classic video games can disrupt automated security exploits.\n\nPlay games to stop machines.\n\nCan simple puzzles outsmart modern automated software?\n\n#AI #CyberSecurity #TechNews #Security",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
-      "status": "MISSED",
-      "caption": "Instinct lands in Google Messages\n\nAI agent Instinct now runs inside Google Messages via RCS, skipping app stores entirely.\n\nTexting an agent feels like texting a human.\n\nWill chat apps become the default operating system for software agents?\n\n#AI #ArtificialIntelligence #Google #AIAgents #TechNews",
+      "topic": "AI Business and Funding",
+      "status": "GENERATED",
+      "caption": "Sunflower raises four million\n\nSunflower secured four million dollars in seed funding to build an email app that cuts inbox clutter using artificial intelligence.\n\nCleaner inboxes mean less daily noise.\n\nHow many hours do you waste sorting junk mail every week?\n\n#AI #Startups #Funding #Productivity",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 09:30 PM",
+      "time": "Yesterday \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:30 PM",
+      "time": "Yesterday \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:30 PM",
+      "time": "Yesterday \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:30 PM",
+      "time": "Yesterday \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:30 PM",
+      "time": "Yesterday \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:45 AM",
+      "time": "Yesterday \u00b7 07:45 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:45 AM",
+      "time": "Yesterday \u00b7 07:45 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:06 PM",
+      "time": "Dec 12 \u00b7 04:06 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:06 PM",
+      "time": "Dec 12 \u00b7 04:06 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:06 PM",
+      "time": "Dec 12 \u00b7 04:06 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:51 AM",
+      "time": "Dec 12 \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:51 AM",
+      "time": "Dec 12 \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:51 AM",
+      "time": "Dec 12 \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:51 AM",
+      "time": "Dec 12 \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:51 AM",
+      "time": "Dec 12 \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -219,24 +225,6 @@
     },
     {
       "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "category": "MISSED",
       "recommendation": "Review scheduling and the grace period."
