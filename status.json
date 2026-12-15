@@ -1,31 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T20:34:59+05:30",
+  "generated_at": "2026-12-16T02:22:49+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "total": 5,
     "posted": 0,
     "ready_generated": 0,
     "failed": 0,
-    "missed": 5
+    "missed": 0
   },
   "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "09:40 PM"
+    "last_checked": "02:15 AM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -55,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Research Breakthrough",
-      "status": "MISSED",
-      "caption": "Freebuff raised fifteen million dollars to test an ad-supported model for free software tools.\n\nFreebuff raised 15 million dollars.\n\nThe startup says one million users currently rely on its free tools.\n\nAds might replace subscriptions.\n\nCan ad-funded tools survive without paywalls?\n\n#Freebuff #TechNews #Funding #AI",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "topic": "AI Industry Map",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "AI Policy and Safety News",
-      "status": "MISSED",
-      "caption": "Meta must let rival agents onto WhatsApp.\n\nThe UK antitrust watchdog ordered Meta to reverse its block on competitor assistants while investigations continue.\n\nOne platform rule changes the entire chat market.\n\nWill watchdogs force big tech to open every messaging app to third party software?\n\n#Meta #Antitrust #WhatsApp #AI1",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "topic": "What the New Release Changes",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,59 +78,84 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Claude now builds custom widgets for iOS and Android devices.\n\nUsers can generate interactive mini-apps directly from chat without building app store submissions.\n\nYour phone screen becomes a blank canvas for instant software.\n\nWould you rather chat with an assistant inside an app or pin its output directly to your home screen?\n\n#AI #Claude #MobileApps #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "Model or Tool Comparison News",
-      "status": "MISSED",
-      "caption": "Oracle secures funding through 2030.\n\nThe cloud giant says its massive artificial intelligence data center build-out has solid financial backing despite rising bear market doubts.\n\nMoney flows faster than actual revenue returns.\n\nCan long term infrastructure bets outpace current software earnings?\n\n#Oracle #CloudComputing #ArtificialIntelligence #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "topic": "AI Trend in the News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI at Work",
-      "status": "MISSED",
-      "caption": "Perplexity hits thirty-five billion\n\nThe search startup is shifting focus to workplace tools and winning major corporate backing from Nvidia.\n\nWorkplace search moves from static folders to live synthesis.\n\nWill enterprise search budgets flow entirely to AI native startups or traditional vendors?\n\n#AI #Perplexity #Nvidia #FutureOfWork #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "topic": "AI Numbers Today",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 07:10 AM",
+      "time": "Today \u00b7 02:22 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:10 AM",
+      "time": "Today \u00b7 02:22 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:10 AM",
+      "time": "Today \u00b7 02:22 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:10 AM",
+      "time": "Today \u00b7 02:22 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:10 AM",
+      "time": "Today \u00b7 02:22 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 07:10 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 07:10 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 07:10 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 07:10 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 07:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -181,65 +206,9 @@
     },
     {
       "time": "Dec 12 \u00b7 04:06 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 12 \u00b7 01:51 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 12 \u00b7 01:51 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 12 \u00b7 01:51 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 12 \u00b7 01:51 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 12 \u00b7 01:51 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
