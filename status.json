@@ -1,37 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T14:28:47+05:30",
+  "generated_at": "2026-12-15T07:10:33+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "total": 5,
     "posted": 0,
-    "ready_generated": 3,
+    "ready_generated": 0,
     "failed": 0,
-    "missed": 2
+    "missed": 0
   },
-  "next_post": {
-    "scheduled_time": "1:30 PM",
-    "post_type": "IMAGE",
-    "topic": "Engagement Insight",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-14T13:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "08:22 PM"
+    "last_checked": "09:40 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "MISSED",
-      "caption": "Apple plans a major hardware barrage for 2027.\n\nThe company is preparing a new line of smart glasses alongside multiple iPhone releases to mark two decades of its flagship phone.\n\nTwenty years of phones leads to a massive hardware refresh.\n\nWill a pair of smart glasses finally convince everyday shoppers to wear computer screens on their faces?\n\n#Apple #SmartGlasses #TechNews #FutureOfTech",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "topic": "AI Research Breakthrough",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "MISSED",
-      "caption": "Half a million users picked safety.\n\nAnthropic surveyed 490,074 Claude users about what matters most. Safety came out as the top request.\n\nGuardrails beat raw speed every time.\n\nWould you trade safety filters for faster answers?\n\n#AI #Anthropic #Claude #AIPolicy #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "topic": "AI Policy and Safety News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -84,69 +78,94 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
-      "caption": "Fake Vikings online\n\nAI video generators are flooding feeds with Viking aesthetics tied to fringe political movements.\n\nPixels hide a real agenda.\n\nShould platforms label synthetic political tropes?\n\n#AI #TechNews #ArtificialIntelligence #SyntheticMedia #ContentModeration",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "GENERATED",
-      "caption": "Tetris blocks counter AI cyberattacks\n\nResearchers found that classic video games can disrupt automated security exploits.\n\nPlay games to stop machines.\n\nCan simple puzzles outsmart modern automated software?\n\n#AI #CyberSecurity #TechNews #Security",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "topic": "Model or Tool Comparison News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "GENERATED",
-      "caption": "Sunflower raises four million\n\nSunflower secured four million dollars in seed funding to build an email app that cuts inbox clutter using artificial intelligence.\n\nCleaner inboxes mean less daily noise.\n\nHow many hours do you waste sorting junk mail every week?\n\n#AI #Startups #Funding #Productivity",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "topic": "AI at Work",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Yesterday \u00b7 09:30 PM",
+      "time": "Today \u00b7 07:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:30 PM",
+      "time": "Today \u00b7 07:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:30 PM",
+      "time": "Today \u00b7 07:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:30 PM",
+      "time": "Today \u00b7 07:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:30 PM",
+      "time": "Today \u00b7 07:10 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 07:45 AM",
+      "time": "Dec 13 \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 07:45 AM",
+      "time": "Dec 13 \u00b7 09:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 13 \u00b7 09:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 13 \u00b7 09:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 13 \u00b7 09:30 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 13 \u00b7 07:45 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 13 \u00b7 07:45 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -187,47 +206,9 @@
     },
     {
       "time": "Dec 12 \u00b7 01:51 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 11 \u00b7 09:26 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 11 \u00b7 09:26 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 10 \u00b7 04:21 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 10 \u00b7 04:21 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 10 \u00b7 04:21 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
