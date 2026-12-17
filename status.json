@@ -1,37 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T06:55:16+05:30",
+  "generated_at": "2026-12-18T00:15:14+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
+    "ready_generated": 0,
     "failed": 0,
     "missed": 0
   },
-  "next_post": {
-    "scheduled_time": "8:30 AM",
-    "post_type": "IMAGE",
-    "topic": "Breaking AI News",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-17T08:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "06:16 PM"
+    "last_checked": "01:08 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "GENERATED",
-      "caption": "Meta brings media creation to Muse\n\nUsers can now generate images and videos directly inside Meta's assistant app and share those files across major social networks.\n\nHoliday feeds are about to get very crowded.\n\nHow will platforms stop synthetic posts from overwhelming human content during peak shopping weeks?\n\n#Meta #ArtificialIntelligence #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "topic": "AI Research Breakthrough",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "GENERATED",
-      "caption": "OpenAI and Anthropic compromised safety standards.\n\nSworn statements from former lab researchers show commercial pressures and financial incentives undermined internal safety oversight.\n\nSafety rules bent for speed.\n\nCan self-regulation survive fierce market competition?\n\n#AI #OpenAI #Anthropic #AIPolicy #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "topic": "AI Policy and Safety News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -84,84 +78,109 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
-      "caption": "State AGs target risky AI models\n\nFour attorneys general are using public nuisance laws to halt dangerous technology without waiting for new rules.\n\nOld laws meet new code.\n\nCan old legal tools really stop modern technology, or will companies simply move to friendlier states?\n\n#AIPolicy #TechLaw #ArtificialIntelligence",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "GENERATED",
-      "caption": "Google launches Titanium\n\nGoogle introduces its first dedicated frontier cyber model named Titanium, built to find security flaws.\n\nBuilt for defense, the model helped researchers uncover zero-day vulnerabilities in critical systems.\n\nCan dedicated cyber models secure software faster than attackers exploit new bugs?\n\n#AI #Google #CyberSecurity #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "topic": "Model or Tool Comparison News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "GENERATED",
-      "caption": "Nvidia CEO Jensen Huang\n\nA detailed timeline shows the sequence of events following the resignation and reinstatement of Nvidia CEO Jensen Huang amid scrutiny.\n\nFrom sudden executive exit to rapid return, the leadership saga unfolds.\n\nHow does leadership stability impact market trust during high-profile investigations?\n\n#Nvidia #JensenHuang #TechNews #ArtificialIntelligence",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "topic": "AI at Work",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 01:00 AM",
+      "time": "Today \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:00 AM",
+      "time": "Today \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:00 AM",
+      "time": "Today \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Yesterday \u00b7 02:51 PM",
+      "time": "Yesterday \u00b7 07:25 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 02:22 AM",
+      "time": "Yesterday \u00b7 12:26 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Yesterday \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 02:22 AM",
+      "time": "Yesterday \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 02:22 AM",
+      "time": "Yesterday \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 02:22 AM",
+      "time": "Yesterday \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 02:22 AM",
+      "time": "Dec 16 \u00b7 02:51 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Dec 16 \u00b7 02:22 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 16 \u00b7 02:22 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 16 \u00b7 02:22 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 16 \u00b7 02:22 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 16 \u00b7 02:22 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -187,31 +206,6 @@
     },
     {
       "time": "Dec 15 \u00b7 07:10 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 13 \u00b7 09:30 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 13 \u00b7 09:30 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 13 \u00b7 09:30 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 13 \u00b7 09:30 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 13 \u00b7 09:30 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     }
