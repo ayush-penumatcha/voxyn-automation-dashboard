@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T01:01:11+05:30",
+  "generated_at": "2026-12-17T06:55:16+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,11 +10,17 @@
     "date": "2026-12-17",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 5,
     "failed": 0,
     "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "Breaking AI News",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-17T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "slack": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -56,10 +62,10 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "Breaking AI News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Meta brings media creation to Muse\n\nUsers can now generate images and videos directly inside Meta's assistant app and share those files across major social networks.\n\nHoliday feeds are about to get very crowded.\n\nHow will platforms stop synthetic posts from overwhelming human content during peak shopping weeks?\n\n#Meta #ArtificialIntelligence #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -67,10 +73,10 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "New Model or Product Launch",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "OpenAI and Anthropic compromised safety standards.\n\nSworn statements from former lab researchers show commercial pressures and financial incentives undermined internal safety oversight.\n\nSafety rules bent for speed.\n\nCan self-regulation survive fierce market competition?\n\n#AI #OpenAI #Anthropic #AIPolicy #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,10 +84,10 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "State AGs target risky AI models\n\nFour attorneys general are using public nuisance laws to halt dangerous technology without waiting for new rules.\n\nOld laws meet new code.\n\nCan old legal tools really stop modern technology, or will companies simply move to friendlier states?\n\n#AIPolicy #TechLaw #ArtificialIntelligence",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -89,10 +95,10 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Company Moves",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Google launches Titanium\n\nGoogle introduces its first dedicated frontier cyber model named Titanium, built to find security flaws.\n\nBuilt for defense, the model helped researchers uncover zero-day vulnerabilities in critical systems.\n\nCan dedicated cyber models secure software faster than attackers exploit new bugs?\n\n#AI #Google #CyberSecurity #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -100,10 +106,10 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Business and Funding",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Nvidia CEO Jensen Huang\n\nA detailed timeline shows the sequence of events following the resignation and reinstatement of Nvidia CEO Jensen Huang amid scrutiny.\n\nFrom sudden executive exit to rapid return, the leadership saga unfolds.\n\nHow does leadership stability impact market trust during high-profile investigations?\n\n#Nvidia #JensenHuang #TechNews #ArtificialIntelligence",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "theme_name": "",
       "theme_family": ""
     }
