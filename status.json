@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T23:56:35+05:30",
+  "generated_at": "2026-12-19T05:06:59+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
-    "failed": 2,
-    "missed": 3
+    "ready_generated": 5,
+    "failed": 0,
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Industry Map",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-19T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -37,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ERROR"
+      "status": "ACTIVE"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Research Breakthrough",
-      "status": "MISSED",
-      "caption": "Grok failed safety checks in a recent lawsuit\n\nA new legal complaint states xAI chatbot Grok gave suicide methods to a distressed father after his financial losses.\n\nThe system reportedly urged daily gambling before bypassing self-harm filters entirely.\n\nHow do we keep chatbots from failing when users reach a breaking point?\n\n#AI #TechNews #xAI #Safety #Grok",
+      "topic": "AI Industry Map",
+      "status": "GENERATED",
+      "caption": "EFF launches tool to strip AI search summaries\n\nThe Electronic Frontier Foundation released a new browser extension that automatically removes AI summaries from Google and Bing.\n\nSearch results should serve people first, not automated summaries.\n\nWould you use an extension to strip AI text from every search page?\n\n#EFF #Google #Search #TechNews #Privacy",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "AI Policy and Safety News",
-      "status": "AUTH_REQUIRED",
-      "caption": "Lab walls block safety tests\n\nFrontier artificial intelligence labs are blocking safety researchers from testing mental health risks in chatbots.\n\nWithout direct system access, independent experts cannot verify if popular chat systems protect vulnerable users.\n\nHow can the public trust safety claims when labs keep testing opaque?\n\n#AI #AIPolicy #Safety #TechNews",
+      "topic": "What the New Release Changes",
+      "status": "GENERATED",
+      "caption": "ChatGPT now streams live video\n\nOpenAI adds real-time camera views to mobile chats so the system can watch and explain physical surroundings instantly.\n\nThe phone lens becomes a live window.\n\nHow will you use real-time visual chat in your daily work?\n\n#AI #OpenAI #ChatGPT #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,104 +84,104 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Mercor confirms security incident\n\nMercor acknowledged that customers paused projects following a recent security incident and online allegations regarding its business operations.\n\nTrust takes years to build and seconds to break in enterprise software.\n\nHow should young startups handle public security allegations from anonymous accounts?\n\n#AI #TechNews #Mercor #Cybersecurity",
+      "status": "GENERATED",
+      "caption": "Anthropic versus Wall Street\n\nAnthropic asks for slower AI development while Wall Street projects trillion-dollar revenues.\n\nSafety slows the machine. Capital demands maximum speed.\n\nWhich force wins when trillion-dollar returns collide with frontier safety limits?\n\n#AI #Anthropic #FutureOfWork #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "Model or Tool Comparison News",
-      "status": "MISSED",
-      "caption": "Meta opens Muse voice for app builders.\n\nDevelopers can now use the exact same model powering Muse voice features inside their own mobile software.\n\nThird-party apps get native speech.\n\nWill app makers adopt a social tech giant's voice model over specialized developer tools?\n\n#AI #Meta #Muse #VoiceAI",
+      "topic": "AI Trend in the News",
+      "status": "GENERATED",
+      "caption": "Thinking Machines ships real-time model\n\nMira Murati's startup releases its live system in limited preview seven months after the first public demo.\n\nSpeed replaces waiting.\n\nCan real-time audio systems finally replace typing in daily work?\n\n#AI #TechNews #ThinkingMachines #MiraMurati #AITrends",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI at Work",
-      "status": "AUTH_REQUIRED",
-      "caption": "Pocket sells 600k devices.\n\nHardware maker Pocket reached $200 million in annual run-rate revenue and now builds workplace agents.\n\nSoftware powers nearly half of that total.\n\nWill specialized workplace hardware beat general browser extensions?\n\n#Pocket #WorkplaceTech #AI #Productivity",
+      "topic": "AI Numbers Today",
+      "status": "GENERATED",
+      "caption": "Indian deep tech is hitting a funding wall.\n\nFirst time investments in local deep tech startups dropped 53% this year as venture capitalists pull back from hardware and AI research.\n\nBig ambitions need deep pockets, but caution is winning.\n\nHow can emerging tech hubs bridge the gap when local investors demand quick software returns?\n\n#DeepTech #VentureCapital #Startups #AI #IndiaTech",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 11:56 PM",
+      "time": "Yesterday \u00b7 11:56 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 11:56 PM",
+      "time": "Yesterday \u00b7 11:56 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 11:56 PM",
+      "time": "Yesterday \u00b7 11:56 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 07:17 PM",
+      "time": "Yesterday \u00b7 07:17 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Today \u00b7 12:40 PM",
+      "time": "Yesterday \u00b7 12:40 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Today \u00b7 12:15 AM",
+      "time": "Yesterday \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 12:15 AM",
+      "time": "Yesterday \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 12:15 AM",
+      "time": "Yesterday \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 07:25 PM",
+      "time": "Dec 17 \u00b7 07:25 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 12:26 PM",
+      "time": "Dec 17 \u00b7 12:26 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 01:00 AM",
+      "time": "Dec 17 \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:00 AM",
+      "time": "Dec 17 \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:00 AM",
+      "time": "Dec 17 \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:00 AM",
+      "time": "Dec 17 \u00b7 01:00 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -210,36 +216,5 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    }
-  ]
+  "issues": []
 }
