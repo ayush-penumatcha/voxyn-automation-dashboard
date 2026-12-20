@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T04:28:08+05:30",
+  "generated_at": "2026-12-20T23:15:48+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,21 +10,15 @@
     "date": "2026-12-20",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
-    "failed": 0,
-    "missed": 0
+    "ready_generated": 0,
+    "failed": 2,
+    "missed": 3
   },
-  "next_post": {
-    "scheduled_time": "8:30 AM",
-    "post_type": "IMAGE",
-    "topic": "Breaking AI News",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-20T08:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "12:17 PM"
+    "last_checked": "12:25 PM"
   },
   "systems": {
     "generator": {
@@ -43,7 +37,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ACTIVE"
+      "status": "ERROR"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -62,7 +56,7 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "Breaking AI News",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "FAA AI rollout\n\nA whistleblower says the new SMART system leaves air traffic controllers confused and frustrated by hasty integration.\n\nSpeeding up safety tools before staff are ready creates hidden hazards.\n\nWhere should the line be drawn between fast adoption and system readiness?\n\n#FAA #ArtificialIntelligence #FutureOfWork #AIPolicy",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -73,7 +67,7 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "New Model or Product Launch",
-      "status": "GENERATED",
+      "status": "AUTH_REQUIRED",
       "caption": "Anthropic restricts model research access\n\nAnthropic updated its usage terms to block certain safety research projects, raising questions across the industry.\n\nSafety rules protect the public, or quiet rivals.\n\nWho decides when research crosses the line into a competitive threat?\n\n#Anthropic #AISafety #TechPolicy #ArtificialIntelligence",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -84,7 +78,7 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Cybersecurity risks need context\n\nMartin Casado argues AI software threats remain manageable compared to historical infrastructure shifts.\n\nOld bugs versus agent vulnerabilities.\n\nDoes software code generation make security worse or simpler?\n\n#AI #Cybersecurity #TechNews #SoftwareEngineering #CloudComputing",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -95,7 +89,7 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Company Moves",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Lutnick defends Nvidia CEO Jensen Huang.\n\nCommerce officials backed chip exports during a tense congressional national security hearing.\n\nWashington backs the chipmakers.\n\nDoes Congress understand chip exports?\n\n#AI #TechNews #Nvidia #AIPolicy #JensenHuang",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
@@ -106,7 +100,7 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Business and Funding",
-      "status": "GENERATED",
+      "status": "AUTH_REQUIRED",
       "caption": "Venture capital finds small pipes\n\nAutofac is automating industrial fluid lines with software to fix a neglected physical bottleneck.\n\nSoftware meets metal pipe fabrication.\n\nCan software fix old physical supply chains?\n\n#AI #TechNews #VC #IndustrialTech #Autofac",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -115,6 +109,31 @@
     }
   ],
   "recent_activity": [
+    {
+      "time": "Today \u00b7 11:15 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 11:15 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 11:15 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 06:43 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Today \u00b7 12:39 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
     {
       "time": "Yesterday \u00b7 10:46 PM",
       "category": "MISSED",
@@ -189,32 +208,38 @@
       "time": "Dec 17 \u00b7 12:26 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 17 \u00b7 01:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 17 \u00b7 01:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 17 \u00b7 01:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 17 \u00b7 01:00 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 16 \u00b7 02:51 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "AUTH_REQUIRED",
+      "recommendation": "Renew LinkedIn authentication."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "4:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "5:30 PM",
+      "post_type": "IMAGE",
+      "category": "AUTH_REQUIRED",
+      "recommendation": "Renew LinkedIn authentication."
+    }
+  ]
 }
