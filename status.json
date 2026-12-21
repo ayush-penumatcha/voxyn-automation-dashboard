@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T04:55:13+05:30",
+  "generated_at": "2026-12-21T16:21:31+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,21 +10,21 @@
     "date": "2026-12-21",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
-    "failed": 0,
-    "missed": 0
+    "ready_generated": 2,
+    "failed": 1,
+    "missed": 2
   },
   "next_post": {
-    "scheduled_time": "8:30 AM",
+    "scheduled_time": "4:30 PM",
     "post_type": "IMAGE",
-    "topic": "AI Research Breakthrough",
+    "topic": "Model or Tool Comparison News",
     "status": "GENERATED",
-    "scheduled_at": "2026-12-21T08:30:00+05:30"
+    "scheduled_at": "2026-12-21T16:30:00+05:30"
   },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "12:25 PM"
+    "last_checked": "01:12 PM"
   },
   "systems": {
     "generator": {
@@ -43,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ACTIVE"
+      "status": "ERROR"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -62,7 +62,7 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "AI Research Breakthrough",
-      "status": "GENERATED",
+      "status": "AUTH_REQUIRED",
       "caption": "Denis Villeneuve draws a hard line on AI.\n\nThe acclaimed director confirms zero artificial intelligence was used in his films, warning that replacing human imagination crosses a dangerous line.\n\nTrue craft leaves a mark machines cannot fake.\n\nWhere do you draw the line between tool and creator in modern cinema?\n\n#ArtificialIntelligence #FilmMaking #TechNews #DenisVilleneuve",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -73,7 +73,7 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "AI Policy and Safety News",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Senate clears new chip export limits\n\nThe US Senate passed fresh restrictions on semiconductor shipments abroad.\n\nLawmakers move to tighten hardware supply chains.\n\nWill stricter shipment rules slow overseas lab builds or accelerate domestic fabrication?\n\n#AI #TechNews #Semiconductors #AIPolicy #Hardware",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
@@ -84,7 +84,7 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Timoth\u00e9e Chalamet demanded AI guardrails on Saturday Night Live.\n\nHollywood stars are bringing mainstream safety debates to prime time television.\n\nPop culture meets policy pressure.\n\nDoes celebrity attention help regulation pass faster, or does it distract from technical engineering reality?\n\n#AI #TechNews #ArtificialIntelligence #AIPolicy #SaturdayNightLive",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -115,6 +115,21 @@
     }
   ],
   "recent_activity": [
+    {
+      "time": "Today \u00b7 04:21 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 04:21 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 08:48 AM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
     {
       "time": "Yesterday \u00b7 11:15 PM",
       "category": "MISSED",
@@ -199,22 +214,26 @@
       "time": "Dec 18 \u00b7 12:15 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 18 \u00b7 12:15 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 17 \u00b7 07:25 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 17 \u00b7 12:26 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "AUTH_REQUIRED",
+      "recommendation": "Renew LinkedIn authentication."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    }
+  ]
 }
