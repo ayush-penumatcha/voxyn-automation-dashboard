@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T07:36:03+05:30",
+  "generated_at": "2026-12-22T21:30:00+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,21 +10,15 @@
     "date": "2026-12-22",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
-    "failed": 0,
-    "missed": 0
+    "ready_generated": 0,
+    "failed": 1,
+    "missed": 4
   },
-  "next_post": {
-    "scheduled_time": "8:30 AM",
-    "post_type": "IMAGE",
-    "topic": "AI Industry Map",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-22T08:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "01:12 PM"
+    "last_checked": "01:19 PM"
   },
   "systems": {
     "generator": {
@@ -43,7 +37,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ACTIVE"
+      "status": "ERROR"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -62,7 +56,7 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "AI Industry Map",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Microsoft calls out AI labs\n\nSatya Nadella criticized labs for creating digital security risks and selling the fixes.\n\nThe fix should not be a new subscription.\n\nWho should pay when autonomous agents introduce major network vulnerabilities?\n\n#Microsoft #Cybersecurity #TechNews #ArtificialIntelligence",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -73,7 +67,7 @@
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
       "topic": "What the New Release Changes",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "OpenAI gives security pros faster tools\n\nOpenAI released a dedicated model designed to help defenders patch vulnerabilities without hitting strict safety refusals.\n\nSecurity teams get speed.\nGuardrails adapt to defenders.\n\nDoes loosening safety filters create more risk than it fixes for enterprise defenders?\n\n#OpenAI #CyberSecurity #DataSecurity #TechNews",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -84,7 +78,7 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
+      "status": "AUTH_REQUIRED",
       "caption": "Google pulls search traffic post\n\nA deleted Google Cloud blog post admitted AI search summaries harm publisher traffic, but Google later blamed an editorial lapse.\n\nDid Google accidentally tell the truth before management hit delete?\n\nCan publishers trust search analytics anymore?\n\n#Google #SearchTraffic #ArtificialIntelligence #Publishers #SEO",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -95,7 +89,7 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Trend in the News",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Anthropic upgrades Sonnet and Opus models\n\nAnthropic added stronger spatial reasoning and 3D skills to its Sonnet and Opus models at no extra cost.\n\nBetter 3D skills change how engineering teams build for physical spaces.\n\nWill spatial upgrades push developers to adopt these models for architecture?\n\n#Anthropic #Sonnet #Opus #SpatialComputing #ArtificialIntelligence",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
@@ -106,7 +100,7 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Numbers Today",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Another Google researcher just walked away.\n\nNeel Nanda resigned from Google DeepMind over concerns about rapid AI development pace.\n\nSafety mechanisms risk becoming obsolete as labs race forward.\n\nShould governments step in to slow frontier model development?\n\n#GoogleAI #AIResearch #AIPolicy #TechNews",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -115,6 +109,31 @@
     }
   ],
   "recent_activity": [
+    {
+      "time": "Today \u00b7 09:29 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 09:29 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 09:29 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 09:29 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 01:54 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
     {
       "time": "Today \u00b7 01:28 AM",
       "category": "MISSED",
@@ -189,32 +208,38 @@
       "time": "Dec 19 \u00b7 11:58 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 18 \u00b7 11:56 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 18 \u00b7 11:56 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 18 \u00b7 11:56 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 18 \u00b7 07:17 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 18 \u00b7 12:40 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
     }
   ],
-  "issues": []
+  "issues": [
+    {
+      "scheduled_time": "8:30 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "AUTH_REQUIRED",
+      "recommendation": "Renew LinkedIn authentication."
+    },
+    {
+      "scheduled_time": "4:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "5:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    }
+  ]
 }
