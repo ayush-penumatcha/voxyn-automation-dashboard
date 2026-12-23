@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T21:30:00+05:30",
+  "generated_at": "2026-12-23T05:54:09+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
-    "failed": 1,
-    "missed": 4
+    "ready_generated": 5,
+    "failed": 0,
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "Breaking AI News",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-23T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -37,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ERROR"
+      "status": "ACTIVE"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
-      "status": "MISSED",
-      "caption": "Microsoft calls out AI labs\n\nSatya Nadella criticized labs for creating digital security risks and selling the fixes.\n\nThe fix should not be a new subscription.\n\nWho should pay when autonomous agents introduce major network vulnerabilities?\n\n#Microsoft #Cybersecurity #TechNews #ArtificialIntelligence",
+      "topic": "Breaking AI News",
+      "status": "GENERATED",
+      "caption": "Friend launched an expensive tier for its AI pendant.\n\nThe wearable device now handles web browsing and shopping for nine hundred ninety-nine dollars a month.\n\nHardware companions pivot hard to high-end automation services.\n\nWho pays a thousand dollars monthly for a necklace that shops online?\n\n#Friend #WearableTech #AIHardware #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
-      "status": "MISSED",
-      "caption": "OpenAI gives security pros faster tools\n\nOpenAI released a dedicated model designed to help defenders patch vulnerabilities without hitting strict safety refusals.\n\nSecurity teams get speed.\nGuardrails adapt to defenders.\n\nDoes loosening safety filters create more risk than it fixes for enterprise defenders?\n\n#OpenAI #CyberSecurity #DataSecurity #TechNews",
+      "topic": "New Model or Product Launch",
+      "status": "GENERATED",
+      "caption": "Software agents are now debating their own internal awareness.\n\nAutonomous systems are asking engineers whether math can truly experience subjective reality.\n\nCode blocks are starting to sound remarkably human.\n\nWhere do we draw the line between complex simulation and genuine sentience?\n\n#ArtificialIntelligence #TechNews #OpenAI #GoogleAI #FutureOfWork",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,84 +84,84 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "AUTH_REQUIRED",
-      "caption": "Google pulls search traffic post\n\nA deleted Google Cloud blog post admitted AI search summaries harm publisher traffic, but Google later blamed an editorial lapse.\n\nDid Google accidentally tell the truth before management hit delete?\n\nCan publishers trust search analytics anymore?\n\n#Google #SearchTraffic #ArtificialIntelligence #Publishers #SEO",
+      "status": "GENERATED",
+      "caption": "Coding on mobile is finally here.\n\nCognition brings its Devin coding agent to iPhone and iPad, letting developers review pull requests, delegate tasks, and merge code on the go.\n\nDesk work meets mobile freedom.\n\nWould you trust an AI agent to merge code while you are away from your keyboard?\n\n#Devin #Cognition #MobileCoding #AI #FutureOfWork",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
-      "status": "MISSED",
-      "caption": "Anthropic upgrades Sonnet and Opus models\n\nAnthropic added stronger spatial reasoning and 3D skills to its Sonnet and Opus models at no extra cost.\n\nBetter 3D skills change how engineering teams build for physical spaces.\n\nWill spatial upgrades push developers to adopt these models for architecture?\n\n#Anthropic #Sonnet #Opus #SpatialComputing #ArtificialIntelligence",
+      "topic": "AI Company Moves",
+      "status": "GENERATED",
+      "caption": "Meta agent scheduling social chats.\n\nMeta wants autonomous assistants to talk directly to each other to handle dinner plans and family get-togethers.\n\nYour software talks to their software so you do not have to.\n\nWill letting personal assistants negotiate social calendars save time or strip away the human friction that makes friendships real?\n\n#Meta #AI #SocialNetworking #FutureOfWork",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
-      "status": "MISSED",
-      "caption": "Another Google researcher just walked away.\n\nNeel Nanda resigned from Google DeepMind over concerns about rapid AI development pace.\n\nSafety mechanisms risk becoming obsolete as labs race forward.\n\nShould governments step in to slow frontier model development?\n\n#GoogleAI #AIResearch #AIPolicy #TechNews",
+      "topic": "AI Business and Funding",
+      "status": "GENERATED",
+      "caption": "Major AI labs just restricted cryptanalysis tools.\n\nAmerican cryptographers are pushing back against new safety rules that limit code-breaking tests.\n\nOld code wars are returning to modern codebases.\n\nWho should control access to powerful encryption tools?\n\n#AI #Cybersecurity #Encryption #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 09:29 PM",
+      "time": "Yesterday \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:29 PM",
+      "time": "Yesterday \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:29 PM",
+      "time": "Yesterday \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:29 PM",
+      "time": "Yesterday \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:54 PM",
+      "time": "Yesterday \u00b7 01:54 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Today \u00b7 01:28 AM",
+      "time": "Yesterday \u00b7 01:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:28 AM",
+      "time": "Yesterday \u00b7 01:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:21 PM",
+      "time": "Dec 21 \u00b7 04:21 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 04:21 PM",
+      "time": "Dec 21 \u00b7 04:21 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 08:48 AM",
+      "time": "Dec 21 \u00b7 08:48 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -210,36 +216,5 @@
       "message": "LinkedIn authentication required"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
