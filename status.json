@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T13:00:49+05:30",
+  "generated_at": "2026-12-23T20:35:06+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,21 +10,15 @@
     "date": "2026-12-23",
     "total": 5,
     "posted": 0,
-    "ready_generated": 3,
+    "ready_generated": 0,
     "failed": 0,
-    "missed": 2
+    "missed": 5
   },
-  "next_post": {
-    "scheduled_time": "1:30 PM",
-    "post_type": "IMAGE",
-    "topic": "Engagement Insight",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-23T13:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "01:19 PM"
+    "last_checked": "01:11 PM"
   },
   "systems": {
     "generator": {
@@ -84,7 +78,7 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Coding on mobile is finally here.\n\nCognition brings its Devin coding agent to iPhone and iPad, letting developers review pull requests, delegate tasks, and merge code on the go.\n\nDesk work meets mobile freedom.\n\nWould you trust an AI agent to merge code while you are away from your keyboard?\n\n#Devin #Cognition #MobileCoding #AI #FutureOfWork",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -95,7 +89,7 @@
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Company Moves",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Meta agent scheduling social chats.\n\nMeta wants autonomous assistants to talk directly to each other to handle dinner plans and family get-togethers.\n\nYour software talks to their software so you do not have to.\n\nWill letting personal assistants negotiate social calendars save time or strip away the human friction that makes friendships real?\n\n#Meta #AI #SocialNetworking #FutureOfWork",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -106,7 +100,7 @@
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "topic": "AI Business and Funding",
-      "status": "GENERATED",
+      "status": "MISSED",
       "caption": "Major AI labs just restricted cryptanalysis tools.\n\nAmerican cryptographers are pushing back against new safety rules that limit code-breaking tests.\n\nOld code wars are returning to modern codebases.\n\nWho should control access to powerful encryption tools?\n\n#AI #Cybersecurity #Encryption #TechNews",
       "source_name": "techcrunch.com",
       "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
@@ -115,6 +109,21 @@
     }
   ],
   "recent_activity": [
+    {
+      "time": "Today \u00b7 08:34 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 08:34 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Today \u00b7 08:34 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
     {
       "time": "Today \u00b7 01:00 PM",
       "category": "MISSED",
@@ -199,21 +208,6 @@
       "time": "Dec 20 \u00b7 12:39 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 19 \u00b7 10:46 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 19 \u00b7 10:46 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 19 \u00b7 06:08 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
     }
   ],
   "issues": [
@@ -225,6 +219,24 @@
     },
     {
       "scheduled_time": "10:55 AM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "1:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "4:30 PM",
+      "post_type": "IMAGE",
+      "category": "MISSED",
+      "recommendation": "Review scheduling and the grace period."
+    },
+    {
+      "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
       "category": "MISSED",
       "recommendation": "Review scheduling and the grace period."
