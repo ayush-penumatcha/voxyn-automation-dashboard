@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:35:06+05:30",
+  "generated_at": "2026-12-24T05:44:14+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 5,
     "failed": 0,
-    "missed": 5
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Research Breakthrough",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-24T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "MISSED",
-      "caption": "Friend launched an expensive tier for its AI pendant.\n\nThe wearable device now handles web browsing and shopping for nine hundred ninety-nine dollars a month.\n\nHardware companions pivot hard to high-end automation services.\n\nWho pays a thousand dollars monthly for a necklace that shops online?\n\n#Friend #WearableTech #AIHardware #TechNews",
+      "topic": "AI Research Breakthrough",
+      "status": "GENERATED",
+      "caption": "Sam Altman wants a new federal agency.\n\nThe OpenAI CEO argued that safety for advanced models needs direct government oversight.\n\nSmart systems now outpace human reasoning in key areas.\n\nShould the government regulate frontier labs directly?\n\n#ArtificialIntelligence #OpenAI #AIPolicy #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "MISSED",
-      "caption": "Software agents are now debating their own internal awareness.\n\nAutonomous systems are asking engineers whether math can truly experience subjective reality.\n\nCode blocks are starting to sound remarkably human.\n\nWhere do we draw the line between complex simulation and genuine sentience?\n\n#ArtificialIntelligence #TechNews #OpenAI #GoogleAI #FutureOfWork",
+      "topic": "AI Policy and Safety News",
+      "status": "GENERATED",
+      "caption": "Anthropic employees report that autonomous software agents now run day-to-day operations.\n\nTens of thousands of automated systems handle core tasks while human staff struggle to keep pace.\n\nSoftware runs the lab.\nHumans chase the output.\n\nHow fast can a team adapt when machines dictate the pace of work?\n\n#Anthropic #FutureOfWork #AI #SoftwareAgents",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,94 +84,94 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Coding on mobile is finally here.\n\nCognition brings its Devin coding agent to iPhone and iPad, letting developers review pull requests, delegate tasks, and merge code on the go.\n\nDesk work meets mobile freedom.\n\nWould you trust an AI agent to merge code while you are away from your keyboard?\n\n#Devin #Cognition #MobileCoding #AI #FutureOfWork",
+      "status": "GENERATED",
+      "caption": "OpenAI testing unreleased GPT-Ada model\n\nOpenAI is asking select partners to test a powerful unreleased model named GPT-Ada.\n\nPrivate testing avoids market whiplash.\n\nShould early partner tests be made public immediately?\n\n#OpenAI #GPTAda #TechNews #ArtificialIntelligence",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "MISSED",
-      "caption": "Meta agent scheduling social chats.\n\nMeta wants autonomous assistants to talk directly to each other to handle dinner plans and family get-togethers.\n\nYour software talks to their software so you do not have to.\n\nWill letting personal assistants negotiate social calendars save time or strip away the human friction that makes friendships real?\n\n#Meta #AI #SocialNetworking #FutureOfWork",
+      "topic": "Model or Tool Comparison News",
+      "status": "GENERATED",
+      "caption": "Cloudflare security calls jump 3000pct\n\nAutomated AI hacking tools are accelerating cyber attacks worldwide.\n\nDefense budgets shift toward real-time software patching.\n\nHow fast can security teams adapt to machine-speed breaches?\n\n#Cloudflare #Cybersecurity #ArtificialIntelligence #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "MISSED",
-      "caption": "Major AI labs just restricted cryptanalysis tools.\n\nAmerican cryptographers are pushing back against new safety rules that limit code-breaking tests.\n\nOld code wars are returning to modern codebases.\n\nWho should control access to powerful encryption tools?\n\n#AI #Cybersecurity #Encryption #TechNews",
+      "topic": "AI at Work",
+      "status": "GENERATED",
+      "caption": "Nonprofit fights Meta's new assistant on WhatsApp.\n\nA local group filed an antitrust complaint to stop exclusive integration.\n\nExclusive chat tools change how people reach clients.\n\nWill regulators force apps to open their messaging pipes?\n\n#Meta #Antitrust #WhatsApp #ArtificialIntelligence #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 08:34 PM",
+      "time": "Yesterday \u00b7 08:34 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 08:34 PM",
+      "time": "Yesterday \u00b7 08:34 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 08:34 PM",
+      "time": "Yesterday \u00b7 08:34 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:00 PM",
+      "time": "Yesterday \u00b7 01:00 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:00 PM",
+      "time": "Yesterday \u00b7 01:00 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:29 PM",
+      "time": "Dec 22 \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:29 PM",
+      "time": "Dec 22 \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:29 PM",
+      "time": "Dec 22 \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 09:29 PM",
+      "time": "Dec 22 \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:54 PM",
+      "time": "Dec 22 \u00b7 01:54 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 01:28 AM",
+      "time": "Dec 22 \u00b7 01:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:28 AM",
+      "time": "Dec 22 \u00b7 01:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -210,36 +216,5 @@
       "message": "LinkedIn authentication required"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
