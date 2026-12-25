@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T00:28:48+05:30",
+  "generated_at": "2026-12-26T05:23:45+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
@@ -10,11 +10,17 @@
     "date": "2026-12-26",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 1,
     "failed": 0,
     "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "Breaking AI News",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-26T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,7 +28,7 @@
   },
   "systems": {
     "generator": {
-      "status": "UNKNOWN"
+      "status": "WARNING"
     },
     "slack": {
       "status": "UNKNOWN"
@@ -56,10 +62,10 @@
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
       "topic": "Breaking AI News",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "AI researchers are leaving labs over safety.\n\nA growing wave of engineers is walking away from frontier development, arguing that the push toward superintelligence is moving faster than safety research can handle.\n\nThe race is losing the people building it.\n\nCan regulation keep up when the top builders refuse to look away from the risk?\n\n#AI #ArtificialIntelligence #TechNews #FutureOfWork",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "theme_name": "",
       "theme_family": ""
     },
