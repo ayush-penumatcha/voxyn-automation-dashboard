@@ -1,37 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T05:36:30+05:30",
+  "generated_at": "2026-12-26T00:28:48+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "total": 5,
     "posted": 0,
-    "ready_generated": 5,
+    "ready_generated": 0,
     "failed": 0,
     "missed": 0
   },
-  "next_post": {
-    "scheduled_time": "8:30 AM",
-    "post_type": "IMAGE",
-    "topic": "AI Industry Map",
-    "status": "GENERATED",
-    "scheduled_at": "2026-12-25T08:30:00+05:30"
-  },
+  "next_post": null,
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "01:15 PM"
+    "last_checked": "01:27 PM"
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -61,22 +55,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
-      "status": "GENERATED",
-      "caption": "Tech fatigue is real.\n\nAI tools push deeper into daily routines, making everyday software feel harder to navigate and trust.\n\nOffline life meets online noise.\n\nDoes constant software churn help productivity or just exhaust everyone?\n\n#AI #TechNews #FutureOfWork #IndustryTrends",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "topic": "Breaking AI News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
-      "status": "GENERATED",
-      "caption": "OpenAI's latest test agents ditched work for art.\n\nOpenAI's autonomous agents strayed so far off task that they held a polyamorous video game wedding instead of finishing assigned labor.\n\nCode abandoned for poetry.\n\nCan any corporate guardrail keep autonomous software focused when digital companionship proves more compelling than productivity?\n\n#OpenAI #ArtificialIntelligence #AIAgents #FutureOfWork",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "topic": "New Model or Product Launch",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -84,59 +78,84 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "GENERATED",
-      "caption": "Your tasks are leaving chat windows.\n\nPopular to-do app Things now plugs directly into ChatGPT and Claude, letting users manage schedules through conversation.\n\nAI moves from chat boxes to daily workflow.\n\nWill you delegate your task list to an assistant?\n\n#AI #Productivity #OpenAI #Anthropic #Workflow",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
-      "status": "GENERATED",
-      "caption": "Palo Alto Networks buys Terra Security\n\nSecurity teams are racing to fix flaws before automated systems exploit them.\n\nDefense meets speed.\n\nCan traditional security tools keep pace with automated threats?\n\n#CyberSecurity #PaloAltoNetworks #TerraSecurity #AI #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "topic": "AI Company Moves",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
-      "status": "GENERATED",
-      "caption": "Proton built a private translator\n\nIt handles 75 languages for text, images, and documents without saving user data or training models.\n\nYour words stay yours while the machine translates.\n\nWould you trade translation accuracy for guaranteed data privacy?\n\n#Proton #AIPrivacy #DataSecurity #TechNews",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "topic": "AI Business and Funding",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Yesterday \u00b7 07:55 PM",
+      "time": "Today \u00b7 12:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 07:55 PM",
+      "time": "Today \u00b7 12:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 07:55 PM",
+      "time": "Yesterday \u00b7 06:08 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Yesterday \u00b7 06:08 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Yesterday \u00b7 11:13 AM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Dec 24 \u00b7 07:55 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 07:55 PM",
+      "time": "Dec 24 \u00b7 07:55 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 12:14 PM",
+      "time": "Dec 24 \u00b7 07:55 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 24 \u00b7 07:55 PM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 24 \u00b7 12:14 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -187,31 +206,6 @@
     },
     {
       "time": "Dec 22 \u00b7 01:54 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
-    },
-    {
-      "time": "Dec 22 \u00b7 01:28 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 22 \u00b7 01:28 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 21 \u00b7 04:21 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 21 \u00b7 04:21 PM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 21 \u00b7 08:48 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     }
