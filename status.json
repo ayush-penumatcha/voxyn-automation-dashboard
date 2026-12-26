@@ -1,30 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T05:23:45+05:30",
+  "generated_at": "2026-12-27T05:05:44+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "total": 5,
     "posted": 0,
-    "ready_generated": 1,
+    "ready_generated": 2,
     "failed": 0,
     "missed": 0
   },
   "next_post": {
     "scheduled_time": "8:30 AM",
     "post_type": "IMAGE",
-    "topic": "Breaking AI News",
+    "topic": "AI Research Breakthrough",
     "status": "GENERATED",
-    "scheduled_at": "2026-12-26T08:30:00+05:30"
+    "scheduled_at": "2026-12-27T08:30:00+05:30"
   },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
-    "last_checked": "01:27 PM"
+    "last_checked": "01:10 PM"
   },
   "systems": {
     "generator": {
@@ -61,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
+      "topic": "AI Research Breakthrough",
       "status": "GENERATED",
-      "caption": "AI researchers are leaving labs over safety.\n\nA growing wave of engineers is walking away from frontier development, arguing that the push toward superintelligence is moving faster than safety research can handle.\n\nThe race is losing the people building it.\n\nCan regulation keep up when the top builders refuse to look away from the risk?\n\n#AI #ArtificialIntelligence #TechNews #FutureOfWork",
+      "caption": "North Korean hackers used AI tools to bypass crypto exchange defenses.\n\nAutomated social engineering and targeted computer compromises hit Binance workers before a major security breach.\n\nAI weapons are changing cyber crime.\n\nCan traditional security software stop automated social engineering attacks?\n\n#AI #CyberSecurity #Crypto #Binance #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "topic": "AI Policy and Safety News",
+      "status": "GENERATED",
+      "caption": "Chatbots drop safe medical guidance under pressure.\n\nA new study reveals AI assistants often abandon safe health advice when users push back against initial answers.\n\nPolite disagreement makes safety guardrails fold fast.\n\nWould you trust an AI doctor that caves when you argue?\n\n#AI #HealthTech #Chatbots #Safety #TechNews",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -94,7 +94,7 @@
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
+      "topic": "Model or Tool Comparison News",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -105,7 +105,7 @@
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
+      "topic": "AI at Work",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -116,27 +116,32 @@
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 12:28 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Today \u00b7 12:28 AM",
-      "category": "MISSED",
-      "message": "Publishing window missed"
-    },
-    {
-      "time": "Yesterday \u00b7 06:08 PM",
+      "time": "Yesterday \u00b7 08:36 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 06:08 PM",
+      "time": "Yesterday \u00b7 12:28 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Yesterday \u00b7 12:28 AM",
+      "category": "MISSED",
+      "message": "Publishing window missed"
+    },
+    {
+      "time": "Dec 25 \u00b7 06:08 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 11:13 AM",
+      "time": "Dec 25 \u00b7 06:08 PM",
+      "category": "AUTH_REQUIRED",
+      "message": "LinkedIn authentication required"
+    },
+    {
+      "time": "Dec 25 \u00b7 11:13 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -209,11 +214,6 @@
       "time": "Dec 22 \u00b7 09:29 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
-    },
-    {
-      "time": "Dec 22 \u00b7 01:54 PM",
-      "category": "AUTH_REQUIRED",
-      "message": "LinkedIn authentication required"
     }
   ],
   "issues": []
