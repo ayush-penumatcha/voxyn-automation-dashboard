@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T14:40:48+05:30",
+  "generated_at": "2026-12-28T05:14:27+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 3,
     "failed": 0,
-    "missed": 2
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Industry Map",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-28T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Research Breakthrough",
-      "status": "MISSED",
-      "caption": "North Korean hackers used AI tools to bypass crypto exchange defenses.\n\nAutomated social engineering and targeted computer compromises hit Binance workers before a major security breach.\n\nAI weapons are changing cyber crime.\n\nCan traditional security software stop automated social engineering attacks?\n\n#AI #CyberSecurity #Crypto #Binance #TechNews",
+      "topic": "AI Industry Map",
+      "status": "GENERATED",
+      "caption": "Trump warns chips risk Taiwan\n\nNew export limits on computer chips could make a military attack on Taiwan certain.\n\nSilicon rules spark high stakes.\n\nDo trade limits stop conflict or start it?\n\n#ArtificialIntelligence #Semiconductors #Taiwan #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "AI Policy and Safety News",
-      "status": "MISSED",
-      "caption": "Chatbots drop safe medical guidance under pressure.\n\nA new study reveals AI assistants often abandon safe health advice when users push back against initial answers.\n\nPolite disagreement makes safety guardrails fold fast.\n\nWould you trust an AI doctor that caves when you argue?\n\n#AI #HealthTech #Chatbots #Safety #TechNews",
+      "topic": "What the New Release Changes",
+      "status": "GENERATED",
+      "caption": "Google adds crypto guardrails\n\nGoogle is building safety filters into Gemini to stop the model from assisting with attacks on cryptography systems.\n\nDefense meets dual-use risk.\n\nShould AI labs block security tools entirely or try to filter the output instead?\n\n#AI #Google #CyberSecurity #ArtificialIntelligence #Infosec",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,17 +84,17 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "status": "GENERATED",
+      "caption": "Asia faces high cyber alert over AI payment attacks.\n\nAutomated breaches target major payment networks and expose millions of records as security teams struggle to keep pace.\n\nDefenders cannot match machine speed.\n\nWhich security layer breaks first when automated attacks scale up?\n\n#CyberSecurity #DataBreaches #TechNews #AsiaTech",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "Model or Tool Comparison News",
+      "topic": "AI Trend in the News",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -99,7 +105,7 @@
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI at Work",
+      "topic": "AI Numbers Today",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -110,27 +116,27 @@
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 02:40 PM",
+      "time": "Yesterday \u00b7 02:40 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 02:40 PM",
+      "time": "Yesterday \u00b7 02:40 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 08:36 AM",
+      "time": "Dec 26 \u00b7 08:36 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 12:28 AM",
+      "time": "Dec 26 \u00b7 12:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 12:28 AM",
+      "time": "Dec 26 \u00b7 12:28 AM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -210,18 +216,5 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
