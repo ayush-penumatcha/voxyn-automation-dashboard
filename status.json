@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T22:08:11+05:30",
+  "generated_at": "2026-12-29T08:51:42+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
-    "failed": 1,
-    "missed": 2
+    "ready_generated": 3,
+    "failed": 0,
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "Breaking AI News",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-29T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -37,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ERROR"
+      "status": "ACTIVE"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Industry Map",
-      "status": "MISSED",
-      "caption": "Trump warns chips risk Taiwan\n\nNew export limits on computer chips could make a military attack on Taiwan certain.\n\nSilicon rules spark high stakes.\n\nDo trade limits stop conflict or start it?\n\n#ArtificialIntelligence #Semiconductors #Taiwan #TechNews",
+      "topic": "Breaking AI News",
+      "status": "GENERATED",
+      "caption": "AI code security holes are rising.\n\nAutomated tools generate code faster than junior developers can review it, creating a backlog of vulnerabilities.\n\nFaster writing means wider windows for attackers.\n\nWho pays the price when the machine writes faster than the human can check?\n\n#AI #Cybersecurity #SoftwareEngineering #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "What the New Release Changes",
-      "status": "AUTH_REQUIRED",
-      "caption": "Google adds crypto guardrails\n\nGoogle is building safety filters into Gemini to stop the model from assisting with attacks on cryptography systems.\n\nDefense meets dual-use risk.\n\nShould AI labs block security tools entirely or try to filter the output instead?\n\n#AI #Google #CyberSecurity #ArtificialIntelligence #Infosec",
+      "topic": "New Model or Product Launch",
+      "status": "GENERATED",
+      "caption": "OpenAI and Anthropic are eating software feature roadmaps before small startups even launch.\n\nFounders facing giant labs in 2027 need clear defensive moves.\n\nBuild the moat before the giant ships the feature.\n\nHow can a small startup survive when platform updates wipe out single-feature products overnight?\n\n#AIStartups #OpenAI #Anthropic #VentureCapital",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,17 +84,17 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Asia faces high cyber alert over AI payment attacks.\n\nAutomated breaches target major payment networks and expose millions of records as security teams struggle to keep pace.\n\nDefenders cannot match machine speed.\n\nWhich security layer breaks first when automated attacks scale up?\n\n#CyberSecurity #DataBreaches #TechNews #AsiaTech",
+      "status": "GENERATED",
+      "caption": "Can word games really measure machine limits?\n\nPerplexity offers a creative test for AI safety.\n\nTesting intelligence with puzzles sounds clever until models learn the answers.\n\nCan language games ever replace real guardrails?\n\n#AI #ArtificialIntelligence #OpenAI #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Trend in the News",
+      "topic": "AI Company Moves",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -99,7 +105,7 @@
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Numbers Today",
+      "topic": "AI Business and Funding",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -110,27 +116,27 @@
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 10:07 PM",
+      "time": "Yesterday \u00b7 10:07 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:07 PM",
+      "time": "Yesterday \u00b7 10:07 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 11:43 AM",
+      "time": "Yesterday \u00b7 11:43 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 02:40 PM",
+      "time": "Dec 27 \u00b7 02:40 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 02:40 PM",
+      "time": "Dec 27 \u00b7 02:40 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -210,24 +216,5 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
