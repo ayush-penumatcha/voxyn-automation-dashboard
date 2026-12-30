@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T21:27:50+05:30",
+  "generated_at": "2026-12-30T06:49:25+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
+    "ready_generated": 5,
     "failed": 0,
-    "missed": 3
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Research Breakthrough",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-30T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "WARNING"
+      "status": "HEALTHY"
     },
     "slack": {
-      "status": "UNKNOWN"
+      "status": "HEALTHY"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "Breaking AI News",
-      "status": "MISSED",
-      "caption": "AI code security holes are rising.\n\nAutomated tools generate code faster than junior developers can review it, creating a backlog of vulnerabilities.\n\nFaster writing means wider windows for attackers.\n\nWho pays the price when the machine writes faster than the human can check?\n\n#AI #Cybersecurity #SoftwareEngineering #TechNews",
+      "topic": "AI Research Breakthrough",
+      "status": "GENERATED",
+      "caption": "Meta promises public ease.\n\nInternal notes from top researcher Yann LeCun show deep worry over scaling limits and reasoning gaps.\n\nPublic hype meets private reality.\n\nCan public marketing survive internal doubt?\n\n#AI #Meta #ArtificialIntelligence #TechNews",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "New Model or Product Launch",
-      "status": "MISSED",
-      "caption": "OpenAI and Anthropic are eating software feature roadmaps before small startups even launch.\n\nFounders facing giant labs in 2027 need clear defensive moves.\n\nBuild the moat before the giant ships the feature.\n\nHow can a small startup survive when platform updates wipe out single-feature products overnight?\n\n#AIStartups #OpenAI #Anthropic #VentureCapital",
+      "topic": "AI Policy and Safety News",
+      "status": "GENERATED",
+      "caption": "Scoops show safety gaps.\n\nInvestigative reporting reveals deep vulnerabilities across major defense and tech infrastructure this year.\n\nPrivate discoveries drive public accountability.\n\nWhat safety issue will require an investigation first?\n\n#AI #Cybersecurity #TechNews #DataSecurity #TechPolicy",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,64 +84,64 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "MISSED",
-      "caption": "Can word games really measure machine limits?\n\nPerplexity offers a creative test for AI safety.\n\nTesting intelligence with puzzles sounds clever until models learn the answers.\n\nCan language games ever replace real guardrails?\n\n#AI #ArtificialIntelligence #OpenAI #TechNews",
+      "status": "GENERATED",
+      "caption": "Nvidia backs 100 startups\n\nNvidia has channeled its surging chip revenue into funding over 100 artificial intelligence startups since 2023.\n\nWho controls the hardware stack usually controls the winners.\n\nDoes hardware capital give chip makers too much leverage over the next generation of builders?\n\n#Nvidia #AIStartups #VentureCapital #Semiconductors",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Company Moves",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "topic": "Model or Tool Comparison News",
+      "status": "GENERATED",
+      "caption": "XPeng bets humanoid robots beat car profits soon.\n\nThe car maker says walking machines could outearn vehicles in a few years.\n\nCars are complex, but walking robots might bring higher margins.\n\nWill car makers successfully pivot to physical robots?\n\n#AI #Robotics #TechNews #XPeng",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI Business and Funding",
-      "status": "NOT_GENERATED",
-      "caption": "",
-      "source_name": "",
-      "source_url": "",
+      "topic": "AI at Work",
+      "status": "GENERATED",
+      "caption": "AI costs are splitting in two.\n\nBuilding frontier models is getting vastly more expensive, but running them is getting cheaper for everyday users.\n\nRunning models gets cheaper while building them gets costlier.\n\nWill higher infrastructure costs lock out new lab competitors entirely?\n\n#AI #TechNews #FutureOfWork #OpenAI #Anthropic",
+      "source_name": "techcrunch.com",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 09:27 PM",
+      "time": "Yesterday \u00b7 09:27 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:12 PM",
+      "time": "Yesterday \u00b7 01:12 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 01:12 PM",
+      "time": "Yesterday \u00b7 01:12 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 10:07 PM",
+      "time": "Dec 28 \u00b7 10:07 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 10:07 PM",
+      "time": "Dec 28 \u00b7 10:07 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 11:43 AM",
+      "time": "Dec 28 \u00b7 11:43 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -210,24 +216,5 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
