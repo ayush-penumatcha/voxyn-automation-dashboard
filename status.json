@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:48:35+05:30",
+  "generated_at": "2026-12-31T06:30:06+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
-    "failed": 1,
-    "missed": 4
+    "ready_generated": 1,
+    "failed": 0,
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Industry Map",
+    "status": "GENERATED",
+    "scheduled_at": "2026-12-31T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -22,10 +28,10 @@
   },
   "systems": {
     "generator": {
-      "status": "HEALTHY"
+      "status": "WARNING"
     },
     "slack": {
-      "status": "HEALTHY"
+      "status": "UNKNOWN"
     },
     "linkedin_auth": {
       "status": "ERROR"
@@ -37,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ERROR"
+      "status": "ACTIVE"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Research Breakthrough",
-      "status": "MISSED",
-      "caption": "Meta promises public ease.\n\nInternal notes from top researcher Yann LeCun show deep worry over scaling limits and reasoning gaps.\n\nPublic hype meets private reality.\n\nCan public marketing survive internal doubt?\n\n#AI #Meta #ArtificialIntelligence #TechNews",
+      "topic": "AI Industry Map",
+      "status": "GENERATED",
+      "caption": "Turning off writing assistants in Docs\n\nGoogle Docs makes it easy to hide those persistent writing pop-ups if you prefer a blank page.\n\nA quiet workspace beats a crowded screen.\n\nHow do you prefer your writing interface?\n\n#GoogleDocs #TechTips #Productivity #Software",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "AI Policy and Safety News",
-      "status": "MISSED",
-      "caption": "Scoops show safety gaps.\n\nInvestigative reporting reveals deep vulnerabilities across major defense and tech infrastructure this year.\n\nPrivate discoveries drive public accountability.\n\nWhat safety issue will require an investigation first?\n\n#AI #Cybersecurity #TechNews #DataSecurity #TechPolicy",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "topic": "What the New Release Changes",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -78,74 +84,74 @@
       "scheduled_time": "1:30 PM",
       "post_type": "IMAGE",
       "topic": "Engagement Insight",
-      "status": "AUTH_REQUIRED",
-      "caption": "Nvidia backs 100 startups\n\nNvidia has channeled its surging chip revenue into funding over 100 artificial intelligence startups since 2023.\n\nWho controls the hardware stack usually controls the winners.\n\nDoes hardware capital give chip makers too much leverage over the next generation of builders?\n\n#Nvidia #AIStartups #VentureCapital #Semiconductors",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "Model or Tool Comparison News",
-      "status": "MISSED",
-      "caption": "XPeng bets humanoid robots beat car profits soon.\n\nThe car maker says walking machines could outearn vehicles in a few years.\n\nCars are complex, but walking robots might bring higher margins.\n\nWill car makers successfully pivot to physical robots?\n\n#AI #Robotics #TechNews #XPeng",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "topic": "AI Trend in the News",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI at Work",
-      "status": "MISSED",
-      "caption": "AI costs are splitting in two.\n\nBuilding frontier models is getting vastly more expensive, but running them is getting cheaper for everyday users.\n\nRunning models gets cheaper while building them gets costlier.\n\nWill higher infrastructure costs lock out new lab competitors entirely?\n\n#AI #TechNews #FutureOfWork #OpenAI #Anthropic",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "topic": "AI Numbers Today",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     }
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 10:48 PM",
+      "time": "Yesterday \u00b7 10:48 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:48 PM",
+      "time": "Yesterday \u00b7 10:48 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:48 PM",
+      "time": "Yesterday \u00b7 10:48 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 10:48 PM",
+      "time": "Yesterday \u00b7 10:48 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 03:13 PM",
+      "time": "Yesterday \u00b7 03:13 PM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 09:27 PM",
+      "time": "Dec 29 \u00b7 09:27 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:12 PM",
+      "time": "Dec 29 \u00b7 01:12 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Yesterday \u00b7 01:12 PM",
+      "time": "Dec 29 \u00b7 01:12 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
@@ -210,36 +216,5 @@
       "message": "Publishing window missed"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "1:30 PM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    },
-    {
-      "scheduled_time": "4:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    },
-    {
-      "scheduled_time": "5:30 PM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
