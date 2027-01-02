@@ -1,20 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T17:26:25+05:30",
+  "generated_at": "2027-01-02T06:40:51+05:30",
   "timezone": "Asia/Kolkata",
   "notice": "Upcoming content may be visible here before publication.",
   "caption_visibility": true,
   "system_status": "CRITICAL",
   "system_label": "Action Required",
   "today": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "total": 5,
     "posted": 0,
-    "ready_generated": 0,
-    "failed": 1,
-    "missed": 1
+    "ready_generated": 1,
+    "failed": 0,
+    "missed": 0
   },
-  "next_post": null,
+  "next_post": {
+    "scheduled_time": "8:30 AM",
+    "post_type": "IMAGE",
+    "topic": "AI Industry Map",
+    "status": "GENERATED",
+    "scheduled_at": "2027-01-02T08:30:00+05:30"
+  },
   "auth": {
     "status": "AUTH_REQUIRED",
     "days_remaining": 0,
@@ -37,7 +43,7 @@
       "status": "HEALTHY"
     },
     "publisher": {
-      "status": "ERROR"
+      "status": "ACTIVE"
     },
     "scheduler": {
       "status": "HEALTHY",
@@ -55,22 +61,22 @@
     {
       "scheduled_time": "8:30 AM",
       "post_type": "IMAGE",
-      "topic": "AI Research Breakthrough",
-      "status": "AUTH_REQUIRED",
-      "caption": "AI finds a weird math path\n\nAdvanced software is writing equations that human mathematicians struggle to decode.\n\nStrange symbols lead to real answers.\n\nCan humans trust proofs they cannot fully read?\n\n#ArtificialIntelligence #Math #TechNews #Research",
+      "topic": "AI Industry Map",
+      "status": "GENERATED",
+      "caption": "Reclaiming social media feeds takes active filter work now.\n\nAutomated feeds push endless noise unless users take back the controls.\n\nAlgorithm clutter forces feed ownership.\n\nHow do you filter your daily feeds?\n\n#TechNews #FutureOfWork #SocialMedia",
       "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "theme_name": "",
       "theme_family": ""
     },
     {
       "scheduled_time": "10:55 AM",
       "post_type": "IMAGE",
-      "topic": "AI Policy and Safety News",
-      "status": "MISSED",
-      "caption": "The AI graveyard is filling up.\n\nTechCrunch published a running list of high-profile projects and startups that failed to survive or meet expectations.\n\nEven big tech companies can miss the mark when hype runs ahead of reality.\n\nWhich dead project surprised you the most?\n\n#AI #Startups #TechNews #ArtificialIntelligence",
-      "source_name": "techcrunch.com",
-      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "topic": "What the New Release Changes",
+      "status": "NOT_GENERATED",
+      "caption": "",
+      "source_name": "",
+      "source_url": "",
       "theme_name": "",
       "theme_family": ""
     },
@@ -88,7 +94,7 @@
     {
       "scheduled_time": "4:30 PM",
       "post_type": "IMAGE",
-      "topic": "Model or Tool Comparison News",
+      "topic": "AI Trend in the News",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -99,7 +105,7 @@
     {
       "scheduled_time": "5:30 PM",
       "post_type": "IMAGE",
-      "topic": "AI at Work",
+      "topic": "AI Numbers Today",
       "status": "NOT_GENERATED",
       "caption": "",
       "source_name": "",
@@ -110,17 +116,17 @@
   ],
   "recent_activity": [
     {
-      "time": "Today \u00b7 05:25 PM",
+      "time": "Yesterday \u00b7 05:25 PM",
       "category": "MISSED",
       "message": "Publishing window missed"
     },
     {
-      "time": "Today \u00b7 09:24 AM",
+      "time": "Yesterday \u00b7 09:24 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
     {
-      "time": "Yesterday \u00b7 08:37 AM",
+      "time": "Dec 31 \u00b7 08:37 AM",
       "category": "AUTH_REQUIRED",
       "message": "LinkedIn authentication required"
     },
@@ -210,18 +216,5 @@
       "message": "LinkedIn authentication required"
     }
   ],
-  "issues": [
-    {
-      "scheduled_time": "8:30 AM",
-      "post_type": "IMAGE",
-      "category": "AUTH_REQUIRED",
-      "recommendation": "Renew LinkedIn authentication."
-    },
-    {
-      "scheduled_time": "10:55 AM",
-      "post_type": "IMAGE",
-      "category": "MISSED",
-      "recommendation": "Review scheduling and the grace period."
-    }
-  ]
+  "issues": []
 }
